@@ -2778,13 +2778,26 @@
       'We do not publish your review on the site without your permission. Contact details are used only to reply.',
 
     // restaurant ordering system (palvelut.html / services.html)
-    'Asiakas tilaa ja maksaa omalla sivullasi, tilaus ilmestyy keittiön näytölle. Ilman välikäsien provisioita.':
-      'The customer orders and pays on your own site, and the order lands on the kitchen screen. Without a middleman taking a commission.',
+    'Ravintoloille: tilausjärjestelmä ja keittiön näyttö, 5 % tilauksista':
+      'For restaurants: the ordering system and the kitchen screen, 5 % of the orders',
+    'Asiakas valitsee annokset ja maksaa suoraan sivustollasi. Tilaus ilmestyy keittiön näytölle sekunneissa, kuitti tulostuu, ja rahat menevät omalle tilillesi. Tilausjärjestelmä kuuluu Elämyssivusto-pakettiin, ja ainoa jatkuva kulu on 5 % tilauksista.':
+      'The customer picks the dishes and pays on your own site. The order lands on the kitchen screen within seconds, the receipt prints, and the money goes to your own account. The ordering system comes with the Elämyssivusto package, and the only running cost is 5 % of the orders.',
+    'Ei kuukausimaksua': 'No monthly fee',
+    'Tilausjärjestelmä sisältyy Elämyssivusto-pakettiin. Sivusto, tilaaminen ja keittiön näyttö samalla kertamaksulla.':
+      'The ordering system comes with the Elämyssivusto package. The site, the ordering and the kitchen screen for one fee.',
+    'tilauksista': 'of the orders',
+    'Siitä 1,5 % menee maksunvälittäjälle korttimaksuista ja loput meille järjestelmän pyörittämisestä.':
+      'Of that, 1.5 % goes to the payment provider for card payments and the rest to us for running the system.',
+    'Ei kuukausimaksua, ei avausmaksua, ei erillistä ylläpitolaskua. Hiljaisesta kuukaudesta ei tule kuluja.':
+      'No monthly fee, no setup fee, no separate upkeep invoice. A quiet month costs nothing.',
+    'Sisältyy Elämyssivusto-pakettiin': 'Comes with the Elämyssivusto package',
+    'Kertamaksu 998 euroa, ja tilauksista 5 %. Muita kuluja ei ole.':
+      'A one-time fee of 998 euros, plus 5 % of the orders. There are no other costs.',
+    'Asiakas tilaa ja maksaa omalla sivullasi, tilaus ilmestyy keittiön näytölle. Sisältyy Elämyssivusto-pakettiin.':
+      'The customer orders and pays on your own site, and the order lands on the kitchen screen. Comes with the Elämyssivusto package.',
     'Tilausjärjestelmä ravintoloille': 'Ordering system for restaurants',
     'Tilaukset omalta sivulta,': 'Orders from your own site,',
     'ilman välikäsiä.': 'with nobody in between.',
-    'Asiakas valitsee annokset ja maksaa suoraan sivustollasi. Tilaus ilmestyy keittiön näytölle sekunneissa, kuitti tulostuu, ja rahat menevät omalle tilillesi. Emme ota siivua tilauksista.':
-      'The customer picks the dishes and pays on your own site. The order lands on the kitchen screen within seconds, the receipt prints, and the money goes to your own account. We take no cut of the orders.',
     'Asiakas tilaa puhelimella': 'The customer orders on their phone',
     'Ruokalista, lisätäytteet ja koot omalla sivullasi. Maksu kortilla, Apple Paylla, Google Paylla tai laskulla, heti tilauksen yhteydessä.':
       'The menu, extra toppings and sizes on your own site. Payment by card, Apple Pay, Google Pay or invoice, right as the order is placed.',
@@ -2804,7 +2817,6 @@
       'A cart on a restaurant site: two pizzas, the total and a checkout button.',
     'Keittiön näyttö kolmessa sarakkeessa: uudet, työn alla ja valmiina olevat tilaukset.':
       'A kitchen screen in three columns: new, in progress and ready orders.',
-    '0 % provisio tilauksista': '0 % commission on orders',
     'Rahat suoraan omalle tilille': 'Money straight to your own account',
     'Nouto ja kotiinkuljetus': 'Pickup and home delivery',
     'Ajastetut tilaukset etukäteen': 'Orders scheduled ahead',
@@ -2823,10 +2835,6 @@
       'The Hämpin Pizzeria home page with an order online button.',
     'Suoraman Grillin esittelysivusto tummalla taustalla.':
       'The Suoraman Grilli demo site on a dark background.',
-    '69 euroa kuukaudessa': '69 euros a month',
-    ', verkkosivupaketin päälle': ', on top of the website package',
-    'Ei avausmaksua, ei provisiota tilauksista. 12 kuukauden sopimus, kuukausimaksu kattaa myös ylläpidon.':
-      'No setup fee, no commission on orders. A 12-month contract, and the monthly fee covers upkeep too.',
     'Varaa esittely →': 'Book a demo →',
 
     // page titles + meta descriptions (SEO relevant, EN mirrors help canonical alt-lang)
