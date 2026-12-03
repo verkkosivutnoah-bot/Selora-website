@@ -2777,6 +2777,58 @@
     'Emme julkaise arviota sivustolla ilman lupaasi. Yhteystietoja käytetään vain vastaamiseen.':
       'We do not publish your review on the site without your permission. Contact details are used only to reply.',
 
+    // restaurant ordering system (palvelut.html / services.html)
+    'Asiakas tilaa ja maksaa omalla sivullasi, tilaus ilmestyy keittiön näytölle. Ilman välikäsien provisioita.':
+      'The customer orders and pays on your own site, and the order lands on the kitchen screen. Without a middleman taking a commission.',
+    'Tilausjärjestelmä ravintoloille': 'Ordering system for restaurants',
+    'Tilaukset omalta sivulta,': 'Orders from your own site,',
+    'ilman välikäsiä.': 'with nobody in between.',
+    'Asiakas valitsee annokset ja maksaa suoraan sivustollasi. Tilaus ilmestyy keittiön näytölle sekunneissa, kuitti tulostuu, ja rahat menevät omalle tilillesi. Emme ota siivua tilauksista.':
+      'The customer picks the dishes and pays on your own site. The order lands on the kitchen screen within seconds, the receipt prints, and the money goes to your own account. We take no cut of the orders.',
+    'Asiakas tilaa puhelimella': 'The customer orders on their phone',
+    'Ruokalista, lisätäytteet ja koot omalla sivullasi. Maksu kortilla, Apple Paylla, Google Paylla tai laskulla, heti tilauksen yhteydessä.':
+      'The menu, extra toppings and sizes on your own site. Payment by card, Apple Pay, Google Pay or invoice, right as the order is placed.',
+    'Keittiö näkee tilauksen heti': 'The kitchen sees it at once',
+    'Tilaus hälyttää keittiön näytöllä, kuitti tulostuu ja henkilökunta valitsee valmistumisajan. Asiakas saa sen tiedon sähköpostiinsa.':
+      'The order alerts the kitchen screen, the receipt prints and the staff pick a ready time. The customer gets that time by email.',
+    'Nouto tai kotiinkuljetus': 'Pickup or home delivery',
+    'Molemmilla omat aukioloajat, kuljetusmaksut ja minimitilaukset. Kiireisenä iltana kuljetuksen saa suljettua yhdellä napilla.':
+      'Each has its own hours, delivery fees and minimum orders. On a busy night delivery closes with one button.',
+    'Asiakkaan näkymä': 'What the customer sees',
+    'Ruokalista ja ostoskori ravintolan omassa ulkoasussa, osana samaa sivustoa.':
+      'The menu and the cart in the restaurant\'s own look, part of the same site.',
+    'Keittiön näyttö': 'The kitchen screen',
+    'Uudet, työn alla ja noutoa odottavat tilaukset. Toimii tabletilla, läppärillä ja puhelimella.':
+      'New, in progress and waiting for pickup. Works on a tablet, a laptop and a phone.',
+    'Ostoskori ravintolan sivustolla: kaksi pizzaa, yhteissumma ja siirry kassalle -painike.':
+      'A cart on a restaurant site: two pizzas, the total and a checkout button.',
+    'Keittiön näyttö kolmessa sarakkeessa: uudet, työn alla ja valmiina olevat tilaukset.':
+      'A kitchen screen in three columns: new, in progress and ready orders.',
+    '0 % provisio tilauksista': '0 % commission on orders',
+    'Rahat suoraan omalle tilille': 'Money straight to your own account',
+    'Nouto ja kotiinkuljetus': 'Pickup and home delivery',
+    'Ajastetut tilaukset etukäteen': 'Orders scheduled ahead',
+    'Kuittitulostus keittiöön': 'Receipt printing in the kitchen',
+    'Ruokalista omaan hallintaan': 'The menu in your own hands',
+    'Tilausvahvistukset sähköpostilla': 'Order confirmations by email',
+    'Tilausten vastaanotto kiinni yhdellä napilla': 'Close orders with one button',
+    'Rakennettu jo näille': 'Already built for these',
+    'Orivesi, sivusto ja verkkotilaus': 'Orivesi, site and online ordering',
+    'Tampere, nouto ja kotiinkuljetus': 'Tampere, pickup and home delivery',
+    'Kangasala, esittelyversio': 'Kangasala, demo version',
+    'Esittely': 'Demo',
+    'Bambino Pizzerian etusivu, jolla verkkotilaus on auki.':
+      'The Bambino Pizzeria home page with online ordering open.',
+    'Hämpin Pizzerian etusivu, jolla tilaa verkosta -painike.':
+      'The Hämpin Pizzeria home page with an order online button.',
+    'Suoraman Grillin esittelysivusto tummalla taustalla.':
+      'The Suoraman Grilli demo site on a dark background.',
+    '69 euroa kuukaudessa': '69 euros a month',
+    ', verkkosivupaketin päälle': ', on top of the website package',
+    'Ei avausmaksua, ei provisiota tilauksista. 12 kuukauden sopimus, kuukausimaksu kattaa myös ylläpidon.':
+      'No setup fee, no commission on orders. A 12-month contract, and the monthly fee covers upkeep too.',
+    'Varaa esittely →': 'Book a demo →',
+
     // page titles + meta descriptions (SEO relevant, EN mirrors help canonical alt-lang)
     'Selora Oy, Tekoälyvastaanottaja suomalaisille pk-yrityksille': 'Selora, AI receptionist for Finnish SMBs',
     'Selora Oy, Tekoälyvastaanottaja suomalaisille pk-yrityksille | selora.fi':

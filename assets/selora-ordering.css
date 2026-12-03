@@ -1,0 +1,219 @@
+/* ============================================================
+   SELORA ORDERING
+   The restaurant ordering system block: how an order travels
+   from the customer's phone to the kitchen screen, the three
+   systems already running, and what it costs.
+
+   Loaded only on the services pages (palvelut.html,
+   services.html), since nothing else on the site uses it.
+   Sits inside .showcase-belt, so every colour here assumes the
+   dark belt behind it.
+   ============================================================ */
+
+.ord-head { max-width: 46rem; }
+
+/* ---- the three steps -------------------------------------- */
+
+.ord-flow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 3rem;
+}
+.ord-step {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1.5rem 1.6rem;
+  background: rgba(255,255,255,0.035);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 1.1rem;
+}
+.ord-step-num {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: #60A5FA;
+  margin-bottom: 0.9rem;
+}
+.ord-step h3 {
+  font-size: 1.05rem;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+.ord-step p {
+  font-size: 0.88rem;
+  font-weight: 300;
+  line-height: 1.65;
+  color: rgba(255,255,255,0.58);
+}
+
+/* ---- the two screenshots ---------------------------------- */
+
+.ord-shots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.ord-shot {
+  margin: 0;
+  overflow: hidden;
+  background: #0b1222;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 1.1rem;
+}
+.ord-shot img {
+  display: block;
+  width: 100%;
+  /* the height attribute is a presentational hint and would otherwise
+     beat aspect-ratio, leaving the image 800px tall and cropped */
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+}
+.ord-shot figcaption {
+  padding: 0.95rem 1.2rem 1.1rem;
+  font-size: 0.82rem;
+  font-weight: 300;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.58);
+  border-top: 1px solid rgba(255,255,255,0.07);
+}
+.ord-shot figcaption b { display: block; font-weight: 500; color: #fff; margin-bottom: 0.15rem; }
+
+/* ---- what comes with it ----------------------------------- */
+
+.ord-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 0.6rem 1.5rem;
+  margin-top: 2.75rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  list-style: none;
+}
+.ord-facts li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  font-size: 0.88rem;
+  font-weight: 300;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.66);
+}
+.ord-facts li::before {
+  content: "";
+  flex: none;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: #60A5FA;
+  transform: translateY(-0.15rem);
+}
+
+/* ---- the three live systems ------------------------------- */
+
+.ord-live { margin-top: 3.5rem; }
+.ord-live-k {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.45);
+  margin-bottom: 1.25rem;
+}
+.ord-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.ord-card {
+  display: block;
+  overflow: hidden;
+  text-decoration: none;
+  background: rgba(255,255,255,0.035);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 1.1rem;
+  transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+.ord-card:hover,
+.ord-card:focus-visible {
+  background: rgba(255,255,255,0.06);
+  border-color: rgba(96,165,250,0.45);
+  transform: translateY(-3px);
+}
+.ord-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+}
+.ord-card-body { padding: 1.1rem 1.25rem 1.35rem; border-top: 1px solid rgba(255,255,255,0.07); }
+.ord-card-name { font-size: 0.98rem; font-weight: 400; letter-spacing: -0.015em; color: #fff; }
+.ord-card-meta { margin-top: 0.3rem; font-size: 0.8rem; font-weight: 300; color: rgba(255,255,255,0.52); }
+.ord-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.85rem;
+  padding: 0.28rem 0.6rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #86efac;
+  background: rgba(34,197,94,0.1);
+  border: 1px solid rgba(34,197,94,0.28);
+  border-radius: 999px;
+}
+.ord-tag.is-demo { color: #93c5fd; background: rgba(96,165,250,0.1); border-color: rgba(96,165,250,0.3); }
+
+/* ---- price and call to action ----------------------------- */
+
+.ord-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 3rem;
+  padding: 1.75rem 1.9rem;
+  background: linear-gradient(140deg, rgba(37,99,235,0.18), rgba(37,99,235,0.04));
+  border: 1px solid rgba(96,165,250,0.26);
+  border-radius: 1.2rem;
+}
+.ord-price { font-size: 1.45rem; font-weight: 300; letter-spacing: -0.02em; color: #fff; }
+.ord-price b { font-weight: 500; }
+.ord-price-sub { margin-top: 0.35rem; font-size: 0.85rem; font-weight: 300; color: rgba(255,255,255,0.58); }
+.ord-cta-btns { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ord-card { transition: none !important; }
+  .ord-card:hover { transform: none; }
+}
+
+@media (max-width: 900px) {
+  .ord-flow, .ord-cards { grid-template-columns: 1fr; }
+  .ord-shots { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .ord-step p, .ord-facts li, .ord-shot figcaption { font-size: 0.8125rem; }  /* 13px floor */
+  .ord-cta { padding: 1.4rem 1.35rem; }
+  .ord-cta-btns { width: 100%; }
+  .ord-cta-btns .btn { flex: 1 1 100%; justify-content: center; }
+}
+
+/* ---- the bento tile that points here ---------------------- */
+
+/* The bento is a four-wide grid whose hero takes 2x2 and whose four small
+   tiles fill the rest. A fifth tile would sit alone on a new row, so this
+   one spans the full width and reads as a strip instead. */
+@media (min-width: 1000px) {
+  .svc-tile-ord { grid-column: span 4; }
+  .svc-tile-ord p { max-width: 46rem; }
+}

@@ -560,6 +560,7 @@
 <script src="/i18n.js" defer></script>
 <style>.selora-skip{position:absolute;left:-999px;top:0;background:#1D4ED8;color:#fff;padding:0.65rem 1rem;border-radius:0 0 9px 9px;font-family:Inter,sans-serif;font-size:0.85rem;font-weight:600;z-index:100000;text-decoration:none;}.selora-skip:focus{left:0;top:0;}</style>
 <link rel="stylesheet" href="/assets/selora-mobile.css" />
+<link rel="stylesheet" href="/assets/selora-ordering.css" />
 <link rel="stylesheet" href="/assets/selora-review.css" />
 </head>
 <body>
@@ -670,6 +671,15 @@
         </div>
         <h4>Google-arvostelut</h4>
         <p>Automaattinen järjestelmä kerää arvosteluja asiakkailtasi ja kasvattaa Google-näkyvyyttäsi.</p>
+        <span class="svc-cta svc-cta-sm">Lue lisää <span class="svc-cta-arrow" aria-hidden="true">→</span></span>
+      </a>
+
+      <a href="#tilausjarjestelma" class="svc-tile svc-tile-ord reveal reveal-delay-2">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M2 3h2.2l2.1 12.1a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H5.4"/></svg>
+        </div>
+        <h4>Tilausjärjestelmä ravintoloille</h4>
+        <p>Asiakas tilaa ja maksaa omalla sivullasi, tilaus ilmestyy keittiön näytölle. Ilman välikäsien provisioita.</p>
         <span class="svc-cta svc-cta-sm">Lue lisää <span class="svc-cta-arrow" aria-hidden="true">→</span></span>
       </a>
 
@@ -853,6 +863,98 @@
           <div class="cb-bub cb-bub-ai">Hei! Voin kertoa palveluistamme ja hinnoista. Miten voin auttaa?</div>
           <div class="cb-bub cb-bub-user">Paljonko verkkosivut maksavat?</div>
           <div class="cb-bub cb-bub-ai">Kertaluontoiset paketit alkavat 398 eurosta. Kerron mielelläni lisää tarpeesi mukaan.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ordering system for restaurants -->
+  <div class="showcase-block" id="tilausjarjestelma">
+    <div class="container">
+      <div class="ord-head">
+        <p class="section-label" data-sl-reveal>Tilausjärjestelmä ravintoloille</p>
+        <h2 class="section-heading sl-swipe-host" data-sl-split>Tilaukset omalta sivulta, <span class="accent">ilman välikäsiä.</span></h2>
+        <p class="section-sub" data-sl-reveal>Asiakas valitsee annokset ja maksaa suoraan sivustollasi. Tilaus ilmestyy keittiön näytölle sekunneissa, kuitti tulostuu, ja rahat menevät omalle tilillesi. Emme ota siivua tilauksista.</p>
+      </div>
+
+      <div class="ord-flow" data-sl-stagger="120">
+        <div class="ord-step" data-sl-pop>
+          <span class="ord-step-num">01</span>
+          <h3>Asiakas tilaa puhelimella</h3>
+          <p>Ruokalista, lisätäytteet ja koot omalla sivullasi. Maksu kortilla, Apple Paylla, Google Paylla tai laskulla, heti tilauksen yhteydessä.</p>
+        </div>
+        <div class="ord-step" data-sl-pop>
+          <span class="ord-step-num">02</span>
+          <h3>Keittiö näkee tilauksen heti</h3>
+          <p>Tilaus hälyttää keittiön näytöllä, kuitti tulostuu ja henkilökunta valitsee valmistumisajan. Asiakas saa sen tiedon sähköpostiinsa.</p>
+        </div>
+        <div class="ord-step" data-sl-pop>
+          <span class="ord-step-num">03</span>
+          <h3>Nouto tai kotiinkuljetus</h3>
+          <p>Molemmilla omat aukioloajat, kuljetusmaksut ja minimitilaukset. Kiireisenä iltana kuljetuksen saa suljettua yhdellä napilla.</p>
+        </div>
+      </div>
+
+      <div class="ord-shots">
+        <figure class="ord-shot" data-sl-reveal="scale">
+          <img src="/assets/img/order-cart.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Ostoskori ravintolan sivustolla: kaksi pizzaa, yhteissumma ja siirry kassalle -painike." />
+          <figcaption><b>Asiakkaan näkymä</b>Ruokalista ja ostoskori ravintolan omassa ulkoasussa, osana samaa sivustoa.</figcaption>
+        </figure>
+        <figure class="ord-shot" data-sl-reveal="scale">
+          <img src="/assets/img/order-kitchen.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Keittiön näyttö kolmessa sarakkeessa: uudet, työn alla ja valmiina olevat tilaukset." />
+          <figcaption><b>Keittiön näyttö</b>Uudet, työn alla ja noutoa odottavat tilaukset. Toimii tabletilla, läppärillä ja puhelimella.</figcaption>
+        </figure>
+      </div>
+
+      <ul class="ord-facts" data-sl-stagger="60">
+        <li data-sl-reveal>0 % provisio tilauksista</li>
+        <li data-sl-reveal>Rahat suoraan omalle tilille</li>
+        <li data-sl-reveal>Nouto ja kotiinkuljetus</li>
+        <li data-sl-reveal>Ajastetut tilaukset etukäteen</li>
+        <li data-sl-reveal>Kuittitulostus keittiöön</li>
+        <li data-sl-reveal>Ruokalista omaan hallintaan</li>
+        <li data-sl-reveal>Tilausvahvistukset sähköpostilla</li>
+        <li data-sl-reveal>Tilausten vastaanotto kiinni yhdellä napilla</li>
+      </ul>
+
+      <div class="ord-live">
+        <p class="ord-live-k" data-sl-reveal>Rakennettu jo näille</p>
+        <div class="ord-cards" data-sl-stagger="110">
+          <a class="ord-card" href="https://bambino.fi" target="_blank" rel="noopener" data-sl-pop>
+            <img src="/assets/img/order-bambino.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Bambino Pizzerian etusivu, jolla verkkotilaus on auki." />
+            <div class="ord-card-body">
+              <p class="ord-card-name">Bambino Pizzeria</p>
+              <p class="ord-card-meta">Orivesi, sivusto ja verkkotilaus</p>
+              <span class="ord-tag">Käytössä</span>
+            </div>
+          </a>
+          <a class="ord-card" href="https://hampinpizzeria.fi" target="_blank" rel="noopener" data-sl-pop>
+            <img src="/assets/img/order-hampin.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Hämpin Pizzerian etusivu, jolla tilaa verkosta -painike." />
+            <div class="ord-card-body">
+              <p class="ord-card-name">Hämpin Pizzeria</p>
+              <p class="ord-card-meta">Tampere, nouto ja kotiinkuljetus</p>
+              <span class="ord-tag">Käytössä</span>
+            </div>
+          </a>
+          <a class="ord-card" href="https://suoraman-grilli.vercel.app" target="_blank" rel="noopener" data-sl-pop>
+            <img src="/assets/img/order-suoraman.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Suoraman Grillin esittelysivusto tummalla taustalla." />
+            <div class="ord-card-body">
+              <p class="ord-card-name">Suoraman Grilli</p>
+              <p class="ord-card-meta">Kangasala, esittelyversio</p>
+              <span class="ord-tag is-demo">Esittely</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="ord-cta" data-sl-reveal>
+        <div>
+          <p class="ord-price"><b>69 euroa kuukaudessa</b>, verkkosivupaketin päälle</p>
+          <p class="ord-price-sub">Ei avausmaksua, ei provisiota tilauksista. 12 kuukauden sopimus, kuukausimaksu kattaa myös ylläpidon.</p>
+        </div>
+        <div class="ord-cta-btns">
+          <a href="yhteystiedot.html" class="btn btn-light">Varaa esittely →</a>
+          <a href="hinnoittelu.html" class="btn btn-ghost">Katso hinnat</a>
         </div>
       </div>
     </div>
