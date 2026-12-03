@@ -11,6 +11,12 @@
    ============================================================ */
 
 .ord-head { max-width: 46rem; }
+.ord-head .section-sub {
+  max-width: 40rem;
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: rgba(255,255,255,0.64);
+}
 
 /* ---- the three steps -------------------------------------- */
 
@@ -29,24 +35,28 @@
   border-radius: 1.1rem;
 }
 .ord-step-num {
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 500;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.2em;
   color: #60A5FA;
-  margin-bottom: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 1.1rem;
 }
 .ord-step h3 {
-  font-size: 1.05rem;
+  font-size: 1.12rem;
   font-weight: 400;
-  letter-spacing: -0.02em;
+  line-height: 1.3;
+  letter-spacing: -0.022em;
   color: #fff;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.55rem;
+  text-wrap: balance;
 }
 .ord-step p {
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   font-weight: 300;
-  line-height: 1.65;
-  color: rgba(255,255,255,0.58);
+  line-height: 1.72;
+  color: rgba(255,255,255,0.6);
+  text-wrap: pretty;
 }
 
 /* ---- the two screenshots ---------------------------------- */
@@ -75,21 +85,29 @@
   object-position: top center;
 }
 .ord-shot figcaption {
-  padding: 0.95rem 1.2rem 1.1rem;
-  font-size: 0.82rem;
+  padding: 1.05rem 1.3rem 1.2rem;
+  font-size: 0.86rem;
   font-weight: 300;
-  line-height: 1.6;
-  color: rgba(255,255,255,0.58);
+  line-height: 1.68;
+  color: rgba(255,255,255,0.6);
   border-top: 1px solid rgba(255,255,255,0.07);
+  text-wrap: pretty;
 }
-.ord-shot figcaption b { display: block; font-weight: 500; color: #fff; margin-bottom: 0.15rem; }
+.ord-shot figcaption b {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: -0.018em;
+  color: #fff;
+}
 
 /* ---- what comes with it ----------------------------------- */
 
 .ord-facts {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
-  gap: 0.6rem 1.5rem;
+  gap: 0.85rem 2rem;
   margin-top: 2.75rem;
   padding-top: 2rem;
   border-top: 1px solid rgba(255,255,255,0.08);
@@ -97,12 +115,13 @@
 }
 .ord-facts li {
   display: flex;
-  gap: 0.6rem;
+  gap: 0.7rem;
   align-items: baseline;
-  font-size: 0.88rem;
+  font-size: 0.92rem;
   font-weight: 300;
   line-height: 1.6;
-  color: rgba(255,255,255,0.66);
+  letter-spacing: -0.005em;
+  color: rgba(255,255,255,0.72);
 }
 .ord-facts li::before {
   content: "";
@@ -118,9 +137,9 @@
 
 .ord-live { margin-top: 3.5rem; }
 .ord-live-k {
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 500;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: rgba(255,255,255,0.45);
   margin-bottom: 1.25rem;
@@ -154,8 +173,8 @@
   object-position: top center;
 }
 .ord-card-body { padding: 1.1rem 1.25rem 1.35rem; border-top: 1px solid rgba(255,255,255,0.07); }
-.ord-card-name { font-size: 0.98rem; font-weight: 400; letter-spacing: -0.015em; color: #fff; }
-.ord-card-meta { margin-top: 0.3rem; font-size: 0.8rem; font-weight: 300; color: rgba(255,255,255,0.52); }
+.ord-card-name { font-size: 1.05rem; font-weight: 400; letter-spacing: -0.022em; color: #fff; }
+.ord-card-meta { margin-top: 0.35rem; font-size: 0.85rem; font-weight: 300; line-height: 1.55; color: rgba(255,255,255,0.55); }
 .ord-tag {
   display: inline-flex;
   align-items: center;
@@ -188,27 +207,31 @@
 }
 .ord-money-num {
   display: block;
-  font-size: 2.1rem;
-  font-weight: 300;
-  letter-spacing: -0.04em;
+  font-size: clamp(2.4rem, 1.6rem + 1.6vw, 3rem);
+  font-weight: 200;
+  line-height: 1;
+  letter-spacing: -0.045em;
   color: #fff;
   font-variant-numeric: tabular-nums;
 }
 .ord-money-k {
   display: block;
-  margin-top: 0.15rem;
-  font-size: 0.72rem;
+  margin-top: 0.6rem;
+  font-size: 0.7rem;
   font-weight: 500;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: #60A5FA;
 }
 .ord-money-item p {
-  margin-top: 0.85rem;
-  font-size: 0.86rem;
+  margin-top: 1.05rem;
+  padding-top: 1.05rem;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  font-size: 0.9rem;
   font-weight: 300;
-  line-height: 1.65;
-  color: rgba(255,255,255,0.58);
+  line-height: 1.72;
+  color: rgba(255,255,255,0.6);
+  text-wrap: pretty;
 }
 
 /* ---- price and call to action ----------------------------- */
@@ -225,9 +248,24 @@
   border: 1px solid rgba(96,165,250,0.26);
   border-radius: 1.2rem;
 }
-.ord-price { font-size: 1.45rem; font-weight: 300; letter-spacing: -0.02em; color: #fff; }
-.ord-price b { font-weight: 500; }
-.ord-price-sub { margin-top: 0.35rem; font-size: 0.85rem; font-weight: 300; color: rgba(255,255,255,0.58); }
+.ord-price {
+  font-size: clamp(1.4rem, 1.1rem + 0.8vw, 1.75rem);
+  font-weight: 300;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+  color: #fff;
+  text-wrap: balance;
+}
+.ord-price b { font-weight: 400; }
+.ord-price-sub {
+  margin-top: 0.6rem;
+  max-width: 30rem;
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.62);
+  text-wrap: pretty;
+}
 .ord-cta-btns { display: flex; flex-wrap: wrap; gap: 0.7rem; }
 
 @media (prefers-reduced-motion: reduce) {
@@ -241,7 +279,10 @@
 }
 
 @media (max-width: 640px) {
-  .ord-step p, .ord-facts li, .ord-shot figcaption, .ord-money-item p { font-size: 0.8125rem; }  /* 13px floor */
+  .ord-head .section-sub { font-size: 0.9375rem; line-height: 1.7; }
+  .ord-step p, .ord-facts li, .ord-shot figcaption,
+  .ord-money-item p, .ord-price-sub { font-size: 0.875rem; }
+  .ord-shot figcaption b, .ord-card-name { font-size: 0.95rem; }  /* 13px floor */
   .ord-cta { padding: 1.4rem 1.35rem; }
   .ord-cta-btns { width: 100%; }
   .ord-cta-btns .btn { flex: 1 1 100%; justify-content: center; }
