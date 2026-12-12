@@ -284,19 +284,20 @@
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const OPEN = [630, 630, 630, 630, 630, 630, 660], CLOSE = [1380, 1380, 1380, 1380, 990, 990, 1380];
+  const OPEN = [630, 630, 630, 630, 630, 630, 660], CLOSE = [1380, 1380, 1380, 1380, 1710, 1710, 1380];
   const DAYS = ['Maanantai', 'Tiistai', 'Keskiviikko', 'Torstai', 'Perjantai', 'Lauantai', 'Sunnuntai'];
-  const fmt = (m) => `${Math.floor(m / 60)}.${String(m % 60).padStart(2, '0')}`;
+  const fmt = (m) => { m %= 1440; return `${Math.floor(m / 60)}.${String(m % 60).padStart(2, '0')}`; };
 
   function status() {
     const now = new Date(), d = (now.getDay() + 6) % 7;
     const min = now.getHours() * 60 + now.getMinutes();
-    const open = min >= OPEN[d] && min < CLOSE[d];
+    const p = (d + 6) % 7, late = CLOSE[p] > 1440 && min < CLOSE[p] - 1440; // past midnight on a Fri/Sat night
+    const open = late || (min >= OPEN[d] && min < CLOSE[d]);
     const box = $('#status');
     box.classList.toggle('is-open', open);
     box.classList.toggle('is-closed', !open);
     $('#statusText').textContent = open
-      ? `Auki nyt · sulkeutuu ${fmt(CLOSE[d])}`
+      ? `Auki nyt · sulkeutuu ${fmt(late ? CLOSE[p] : CLOSE[d])}`
       : (min < OPEN[d] ? `Suljettu · avaamme ${fmt(OPEN[d])}` : 'Suljettu tältä päivältä');
     const th = $('#todayHours');
     if (th) th.textContent = `${DAYS[d]} ${fmt(OPEN[d])}–${fmt(CLOSE[d])}`;

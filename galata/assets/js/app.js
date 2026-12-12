@@ -350,7 +350,8 @@
         const [h, m] = s.trim().split('.').map(Number);
         return h * 60 + m;
       });
-      return { day: +tr.dataset.day, open: a, close: b, name: tr.cells[0].textContent, tr };
+      /* closing at or before opening time means after midnight, e.g. 10.30–04.30 */
+      return { day: +tr.dataset.day, open: a, close: b <= a ? b + 1440 : b, name: tr.cells[0].textContent, tr };
     });
   }
   function updateStatus() {
@@ -359,15 +360,17 @@
     const now = new Date();
     const day = (now.getDay() + 6) % 7;                 // ma=0
     const min = now.getHours() * 60 + now.getMinutes();
-    const today = rows[day];
-    const open = min >= today.open && min < today.close;
-    const fmt = (m) => `${Math.floor(m / 60)}.${String(m % 60).padStart(2, '0')}`;
+    const today = rows[day], prev = rows[(day + 6) % 7];
+    const late = prev.close > 1440 && min < prev.close - 1440;   // still yesterday's night
+    const open = late || (min >= today.open && min < today.close);
+    const closeAt = late ? prev.close : today.close;
+    const fmt = (m) => { m %= 1440; return `${Math.floor(m / 60)}.${String(m % 60).padStart(2, '0')}`; };
 
     const box = $('#status'), txt = $('#statusText');
     box.classList.toggle('is-open', open);
     box.classList.toggle('is-closed', !open);
     txt.textContent = open
-      ? `${_('Auki nyt · sulkeutuu')} ${fmt(today.close)}`
+      ? `${_('Auki nyt · sulkeutuu')} ${fmt(closeAt)}`
       : (min < today.open
           ? `${_('Suljettu · avaamme')} ${fmt(today.open)}`
           : _('Suljettu tältä päivältä'));
@@ -376,7 +379,7 @@
 
     const nc = $('#nextChange');
     if (nc) {
-      if (open) nc.textContent = `${_('Suljemme tänään klo')} ${fmt(today.close)}.`;
+      if (open) nc.textContent = `${_(closeAt > 1440 ? 'Suljemme yöllä klo' : 'Suljemme tänään klo')} ${fmt(closeAt)}.`;
       else if (min < today.open) nc.textContent = `${_('Avaamme tänään klo')} ${fmt(today.open)}.`;
       else {
         const nxt = rows[(day + 1) % 7];
