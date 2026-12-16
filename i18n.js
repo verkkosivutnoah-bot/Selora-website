@@ -2802,20 +2802,46 @@
       'Try it free first',
     'Sen jälkeen 690 € + alv vuodessa ja 2,5 % tilauksista. Sopimus on 12 kuukautta kerrallaan.':
       'After that 690 € + VAT a year and 2.5 % of the orders. The contract runs 12 months at a time.',
-    '+ alv vuodessa, ja 2,5 % tilauksista':
-      '+ VAT per year, and 2.5 % of the orders',
-    'Ravintolan verkkosivut ja verkkotilaukset yhdellä sopimuksella. Kokeilu on maksuton kuukauden ajan tai kunnes verkkotilauksia on kertynyt 1 000 eurolla. Sopimus on 12 kuukautta kerrallaan.':
-      'A restaurant website and online ordering in one contract. The trial is free for a month or until online orders reach 1,000 euros. The contract runs 12 months at a time.',
-    'Verkkosivut ja ylläpito sisältyvät':
-      'Website and upkeep included',
-    'Keittiön tilausnäkymä':
-      'Kitchen order screen',
-    'Ruokalistan ja hintojen muutokset':
-      'Menu and price changes',
-    'Rahat suoraan omalle Stripe-tilille':
-      'Money straight to your own Stripe account',
-    'Stripen maksunvälitysmaksut erikseen':
-      'Stripe\'s processing fees are separate',
+    'Tilausjärjestelmä ravintoloille.':
+      'Ordering system for restaurants.',
+    'Ensin maksutta.':
+      'Free at first.',
+    'Ravintolan verkkosivut, verkkotilaukset ja keittiön näyttö yhdellä sopimuksella. Kokeile ensin omilla asiakkaillasi ja maksa vasta, kun kokeilu päättyy.':
+      'A restaurant website, online ordering and a kitchen screen in one contract. Try it with your own customers first, and pay only once the trial ends.',
+    'Kokeilun ajan':
+      'During the trial',
+    'Kuukausi tai 1 000 € verkkotilauksia, kumpi täyttyy ensin. Voit lopettaa kokeilun aikana ilman kuluja.':
+      'A month or 1,000 € of online orders, whichever comes first. You can stop during the trial at no cost.',
+    'Kokeilun jälkeen':
+      'After the trial',
+    'Vuosimaksu':
+      'Yearly fee',
+    '+ alv, laskutetaan vuodeksi etukäteen':
+      '+ VAT, invoiced a year in advance',
+    'Verkkotilauksista':
+      'Of online orders',
+    'sisältää alv:n, peritään automaattisesti':
+      'VAT included, taken automatically',
+    'Stripen maksunvälitysmaksut erikseen, myös kokeilun aikana. Sopimus on 12 kuukautta kerrallaan.':
+      'Stripe\'s processing fees are separate, during the trial too. The contract runs 12 months at a time.',
+    'Katso, miten tilaus kulkee keittiöön →':
+      'See how an order reaches the kitchen →',
+    'Sivusto ja ylläpito':
+      'Website and upkeep',
+    'Verkkosivut omassa ilmeessäsi, palvelimet ja päivitykset.':
+      'A website in your own look, hosting and updates.',
+    'Nouto ja kuljetus':
+      'Pickup and delivery',
+    'Omat aukioloajat molemmille, myös ajastetut tilaukset.':
+      'Separate opening hours for each, and scheduled orders too.',
+    'Ruokalista ajan tasalla':
+      'A menu that stays current',
+    'Annosten ja hintojen muutokset kuuluvat hintaan.':
+      'Changes to dishes and prices are part of the price.',
+    'Rahat suoraan sinulle':
+      'Money straight to you',
+    'Maksut menevät omalle Stripe-tilillesi.':
+      'Payments go to your own Stripe account.',
     'Tilausjärjestelmä ravintoloille': 'Ordering system for restaurants',
     'Tilaukset omalta sivulta,': 'Orders from your own site,',
     'ilman välikäsiä.': 'with nobody in between.',

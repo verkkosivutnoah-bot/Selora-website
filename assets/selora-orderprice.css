@@ -1,0 +1,134 @@
+/* ============================================================
+   SELORA ORDER PRICE
+   The restaurant ordering section on the pricing pages
+   (hinnoittelu.html, pricing.html): the kitchen screen and the
+   customer's phone on one side, the price as a till receipt on
+   the other.
+   ============================================================ */
+
+.opr {
+  position: relative;
+  overflow: hidden;
+  padding: 7rem 0 7.5rem;
+  background:
+    radial-gradient(46rem 34rem at 22% 62%, rgba(96,165,250,0.30), transparent 70%),
+    radial-gradient(38rem 30rem at 88% 30%, rgba(29,78,216,0.13), transparent 70%),
+    linear-gradient(180deg, #F8FAFF 0%, #e7eefb 100%);
+}
+
+.opr-head {
+  display: grid;
+  grid-template-columns: minmax(0,1.15fr) minmax(0,1fr);
+  gap: 3rem;
+  align-items: end;
+}
+.opr-head .section-heading { margin-bottom: 0; text-wrap: balance; }
+.opr-head .accent { display: block; padding-left: 0; }
+.opr-head .section-sub { font-size: 0.95rem; color: #52627a; text-wrap: pretty; }
+
+.opr-stage {
+  display: grid;
+  grid-template-columns: minmax(0,1.62fr) minmax(0,1fr);
+  gap: 4.5rem;
+  align-items: center;
+  margin-top: 4rem;
+}
+
+/* ---- devices ---------------------------------------------- */
+
+.opr-devices { position: relative; padding-bottom: 4.5rem; }
+.opr-tablet {
+  padding: 0.7rem;
+  background: linear-gradient(150deg, #27324a, #0b1221 60%);
+  border-radius: 1.6rem;
+  box-shadow: 0 50px 90px -40px rgba(11,26,62,0.6), 0 12px 28px -16px rgba(11,26,62,0.35), inset 0 0 0 1px rgba(255,255,255,0.09);
+}
+.opr-tablet img { display: block; width: 100%; height: auto; border-radius: 1rem; }
+.opr-phone {
+  position: absolute;
+  right: -1.9rem;
+  bottom: 0;
+  width: 29%;
+  padding: 0.42rem;
+  background: linear-gradient(150deg, #33405c, #0b1221 55%);
+  border-radius: 1.7rem;
+  box-shadow: 0 36px 60px -22px rgba(11,26,62,0.65), inset 0 0 0 1px rgba(255,255,255,0.12);
+}
+/* the cart drawer is the right-hand 409 px of the 1280 px shot */
+.opr-phone img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 406 / 800;
+  object-fit: cover;
+  object-position: right center;
+  border-radius: 1.32rem;
+}
+
+/* ---- the receipt ------------------------------------------ */
+
+.opr-receipt-wrap { filter: drop-shadow(0 30px 34px rgba(11,26,62,0.2)) drop-shadow(0 2px 4px rgba(11,26,62,0.08)); }
+.opr-receipt {
+  --tooth: 12px;
+  padding: 2.3rem 2.1rem calc(2rem + var(--tooth));
+  background: #fff;
+  border-radius: 0.9rem 0.9rem 0 0;
+  color: #0f172a;
+  font-variant-numeric: tabular-nums;
+  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / calc(var(--tooth) * 2) 51% repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - var(--tooth)) no-repeat;
+          mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / calc(var(--tooth) * 2) 51% repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - var(--tooth)) no-repeat;
+}
+.opr-k { font-size: 0.75rem; font-weight: 500; color: var(--blue); }
+.opr-zero { display: block; margin-top: 0.35rem; font-size: 4.6rem; font-weight: 300; line-height: 1; letter-spacing: -0.055em; }
+.opr-note { margin-top: 0.8rem; font-size: 0.84rem; line-height: 1.6; color: #52627a; text-wrap: pretty; }
+.opr-after { margin-top: 1.5rem; padding-top: 1.4rem; border-top: 1.5px dashed rgba(15,23,42,0.2); }
+.opr-rows { margin-top: 0.9rem; display: grid; gap: 1.05rem; }
+.opr-row { display: grid; grid-template-columns: 1fr auto; align-items: baseline; column-gap: 1rem; }
+.opr-row dt { font-size: 0.95rem; font-weight: 400; }
+.opr-row dd { font-size: 1.6rem; font-weight: 400; letter-spacing: -0.035em; white-space: nowrap; }
+.opr-row dd.opr-row-sub { grid-column: 1 / -1; font-size: 0.8rem; font-weight: 300; letter-spacing: 0; line-height: 1.55; color: #52627a; white-space: normal; }
+.opr-cta { width: 100%; justify-content: center; margin-top: 1.7rem; min-height: 46px; }
+.opr-fine { margin-top: 1.1rem; font-size: 0.76rem; line-height: 1.6; color: #52627a; text-align: center; text-wrap: balance; }
+
+/* prints out of the till when it scrolls into view */
+html.sl-motion .opr-receipt-wrap .opr-receipt { clip-path: inset(0 0 100% 0); transition: clip-path 1.3s cubic-bezier(0.22,0.8,0.3,1) 0.15s; }
+html.sl-motion .opr-receipt-wrap.in-view .opr-receipt { clip-path: inset(0 0 0 0); }
+
+/* ---- what is included ------------------------------------- */
+
+.opr-inc {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-top: 4.5rem;
+  padding-top: 2.2rem;
+  border-top: 1px solid rgba(15,23,42,0.12);
+}
+.opr-inc b { display: block; font-size: 0.98rem; font-weight: 500; letter-spacing: -0.015em; color: #0f172a; margin-bottom: 0.35rem; }
+.opr-inc span { font-size: 0.85rem; line-height: 1.6; color: #52627a; }
+.opr-more { display: inline-flex; align-items: center; min-height: 44px; margin-top: 1.4rem; font-size: 0.85rem; font-weight: 500; color: var(--blue); text-decoration: none; }
+.opr-more:hover { color: #1e40af; text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 1080px) {
+  .opr-stage { gap: 3.5rem; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); }
+  .opr-inc { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 860px) {
+  .opr { padding: 4.5rem 0 5rem; }
+  .opr-head { grid-template-columns: 1fr; gap: 1.2rem; }
+  .opr-stage { grid-template-columns: 1fr; gap: 3rem; margin-top: 2.6rem; }
+  .opr-phone { right: 0.4rem; }
+  .opr-receipt-wrap { width: 100%; max-width: 26rem; margin: 0 auto; }
+  .opr-inc { margin-top: 3.2rem; }
+}
+@media (max-width: 520px) {
+  .opr-devices { padding-bottom: 3.2rem; }
+  .opr-tablet { padding: 0.4rem; border-radius: 1rem; }
+  .opr-tablet img { border-radius: 0.7rem; }
+  .opr-phone { width: 32%; padding: 0.25rem; border-radius: 1.1rem; }
+  .opr-phone img { border-radius: 0.9rem; }
+  .opr-receipt { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .opr-inc { grid-template-columns: 1fr; gap: 1.4rem; }
+  .opr-row-sub, .opr-fine, .opr-k { font-size: 0.8125rem !important; }
+}

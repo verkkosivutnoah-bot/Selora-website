@@ -428,6 +428,7 @@
 <style>.selora-skip{position:absolute;left:-999px;top:0;background:#1D4ED8;color:#fff;padding:0.65rem 1rem;border-radius:0 0 9px 9px;font-family:Inter,sans-serif;font-size:0.85rem;font-weight:600;z-index:100000;text-decoration:none;}.selora-skip:focus{left:0;top:0;}</style>
 <link rel="stylesheet" href="/assets/selora-mobile.css" />
 <link rel="stylesheet" href="/assets/selora-review.css" />
+<link rel="stylesheet" href="/assets/selora-orderprice.css" />
 </head>
 <body>
 <div class="sl-promo" data-until="2026-09-30">
@@ -573,25 +574,50 @@
         <li>Tuki sähköpostitse</li>
       </ul>
     </div>
-
-    <div class="upkeep reveal" id="tilausjarjestelma">
-      <div>
-        <h3 class="upkeep-name">Tilausjärjestelmä ravintoloille</h3>
-        <div class="upkeep-price-row"><span class="upkeep-price" data-i18n-skip>690 €</span></div>
-        <p class="upkeep-price-note">+ alv vuodessa, ja 2,5 % tilauksista</p>
-        <p class="upkeep-for">Ravintolan verkkosivut ja verkkotilaukset yhdellä sopimuksella. Kokeilu on maksuton kuukauden ajan tai kunnes verkkotilauksia on kertynyt 1 000 eurolla. Sopimus on 12 kuukautta kerrallaan. <a href="palvelut.html#tilausjarjestelma" style="color:var(--blue);white-space:nowrap;">Lue lisää →</a></p>
-      </div>
-      <ul class="upkeep-features">
-        <li>Verkkosivut ja ylläpito sisältyvät</li>
-        <li>Nouto ja kotiinkuljetus</li>
-        <li>Keittiön tilausnäkymä</li>
-        <li>Ruokalistan ja hintojen muutokset</li>
-        <li>Rahat suoraan omalle Stripe-tilille</li>
-        <li>Stripen maksunvälitysmaksut erikseen</li>
-      </ul>
-    </div>
   </div>
 </div>
+
+<!-- Ordering system for restaurants: its own section, its own contract -->
+<section class="opr" id="tilausjarjestelma">
+  <div class="container">
+    <div class="opr-head">
+      <h2 class="section-heading" data-sl-reveal>Tilausjärjestelmä ravintoloille. <span class="accent">Ensin maksutta.</span></h2>
+      <p class="section-sub" data-sl-reveal>Ravintolan verkkosivut, verkkotilaukset ja keittiön näyttö yhdellä sopimuksella. Kokeile ensin omilla asiakkaillasi ja maksa vasta, kun kokeilu päättyy.</p>
+    </div>
+
+    <div class="opr-stage">
+      <div class="opr-devices" data-sl-reveal="scale">
+        <div class="opr-tablet"><img src="/assets/img/order-kitchen.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Keittiön näyttö kolmessa sarakkeessa: uudet, työn alla ja valmiina olevat tilaukset." /></div>
+        <div class="opr-phone"><img src="/assets/img/order-cart.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Ostoskori ravintolan sivustolla: kaksi pizzaa, yhteissumma ja siirry kassalle -painike." /></div>
+      </div>
+
+      <div class="opr-receipt-wrap reveal">
+        <div class="opr-receipt">
+          <p class="opr-k">Kokeilun ajan</p>
+          <span class="opr-zero" data-i18n-skip>0 €</span>
+          <p class="opr-note">Kuukausi tai 1 000 € verkkotilauksia, kumpi täyttyy ensin. Voit lopettaa kokeilun aikana ilman kuluja.</p>
+          <div class="opr-after">
+            <p class="opr-k">Kokeilun jälkeen</p>
+            <dl class="opr-rows">
+              <div class="opr-row"><dt>Vuosimaksu</dt><dd data-i18n-skip>690 €</dd><dd class="opr-row-sub">+ alv, laskutetaan vuodeksi etukäteen</dd></div>
+              <div class="opr-row"><dt>Verkkotilauksista</dt><dd>2,5 %</dd><dd class="opr-row-sub">sisältää alv:n, peritään automaattisesti</dd></div>
+            </dl>
+          </div>
+          <a href="yhteystiedot.html" class="btn btn-blue opr-cta">Varaa esittely →</a>
+          <p class="opr-fine">Stripen maksunvälitysmaksut erikseen, myös kokeilun aikana. Sopimus on 12 kuukautta kerrallaan.</p>
+        </div>
+      </div>
+    </div>
+
+    <ul class="opr-inc" data-sl-stagger="80">
+      <li><b>Sivusto ja ylläpito</b><span>Verkkosivut omassa ilmeessäsi, palvelimet ja päivitykset.</span></li>
+      <li><b>Nouto ja kuljetus</b><span>Omat aukioloajat molemmille, myös ajastetut tilaukset.</span></li>
+      <li><b>Ruokalista ajan tasalla</b><span>Annosten ja hintojen muutokset kuuluvat hintaan.</span></li>
+      <li><b>Rahat suoraan sinulle</b><span>Maksut menevät omalle Stripe-tilillesi.</span></li>
+    </ul>
+    <a href="palvelut.html#tilausjarjestelma" class="opr-more">Katso, miten tilaus kulkee keittiöön →</a>
+  </div>
+</section>
 
 <!-- How it works -->
 <div class="pay-section" id="prosessi">
