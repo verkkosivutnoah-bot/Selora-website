@@ -2778,23 +2778,44 @@
       'We do not publish your review on the site without your permission. Contact details are used only to reply.',
 
     // restaurant ordering system (palvelut.html / services.html)
-    'Ravintoloille: tilausjärjestelmä ja keittiön näyttö, 5 % tilauksista':
-      'For restaurants: the ordering system and the kitchen screen, 5 % of the orders',
-    'Asiakas valitsee annokset ja maksaa suoraan sivustollasi. Tilaus ilmestyy keittiön näytölle sekunneissa, kuitti tulostuu, ja rahat menevät omalle tilillesi. Tilausjärjestelmä kuuluu Elämyssivusto-pakettiin, ja ainoa jatkuva kulu on 5 % tilauksista.':
-      'The customer picks the dishes and pays on your own site. The order lands on the kitchen screen within seconds, the receipt prints, and the money goes to your own account. The ordering system comes with the Elämyssivusto package, and the only running cost is 5 % of the orders.',
-    'Ei kuukausimaksua': 'No monthly fee',
-    'Tilausjärjestelmä sisältyy Elämyssivusto-pakettiin. Sivusto, tilaaminen ja keittiön näyttö samalla kertamaksulla.':
-      'The ordering system comes with the Elämyssivusto package. The site, the ordering and the kitchen screen for one fee.',
-    'tilauksista': 'of the orders',
-    'Siitä 1,5 % menee maksunvälittäjälle korttimaksuista ja loput meille järjestelmän pyörittämisestä.':
-      'Of that, 1.5 % goes to the payment provider for card payments and the rest to us for running the system.',
-    'Ei kuukausimaksua, ei avausmaksua, ei erillistä ylläpitolaskua. Hiljaisesta kuukaudesta ei tule kuluja.':
-      'No monthly fee, no setup fee, no separate upkeep invoice. A quiet month costs nothing.',
-    'Sisältyy Elämyssivusto-pakettiin': 'Comes with the Elämyssivusto package',
-    'Kertamaksu 998 euroa, ja tilauksista 5 %. Muita kuluja ei ole.':
-      'A one-time fee of 998 euros, plus 5 % of the orders. There are no other costs.',
-    'Asiakas tilaa ja maksaa omalla sivullasi, tilaus ilmestyy keittiön näytölle. Sisältyy Elämyssivusto-pakettiin.':
-      'The customer orders and pays on your own site, and the order lands on the kitchen screen. Comes with the Elämyssivusto package.',
+    'Asiakas valitsee annokset ja maksaa suoraan sivustollasi. Tilaus ilmestyy keittiön näytölle sekunneissa, kuitti tulostuu, ja rahat menevät omalle tilillesi. Kokeilu on maksuton, ja sen jälkeen sivusto ja tilausjärjestelmä maksavat 690 € + alv vuodessa ja 2,5 % tilauksista.':
+      'The customer picks the dishes and pays on your own site. The order lands on the kitchen screen within seconds, the receipt prints, and the money goes to your own account. The trial is free, and after it the site and the ordering system cost 690 € + VAT a year and 2.5 % of the orders.',
+    'Asiakas tilaa ja maksaa omalla sivullasi, tilaus ilmestyy keittiön näytölle. Aluksi maksuton kokeilu.':
+      'The customer orders and pays on your own site, and the order lands on the kitchen screen. Starts with a free trial.',
+    'Maksuton kokeilu':
+      'Free trial',
+    'kokeilun ajan':
+      'during the trial',
+    'Kokeilu kestää kuukauden tai kunnes verkkotilauksia on kertynyt 1 000 eurolla, kumpi täyttyy ensin. Sen aikana voit lopettaa ilman kuluja.':
+      'The trial lasts a month or until online orders reach 1,000 euros, whichever comes first. You can stop during it at no cost.',
+    '+ alv vuodessa':
+      '+ VAT per year',
+    'Sivusto, tilausjärjestelmä, ylläpito ja ruokalistan muutokset. Laskutetaan vuodeksi etukäteen, kun kokeilu päättyy.':
+      'The site, the ordering system, upkeep and menu changes. Invoiced a year in advance when the trial ends.',
+    '2,5 %':
+      '2.5 %',
+    'tilauksista':
+      'of the orders',
+    'Peritään automaattisesti jokaisesta verkkotilauksesta ja sisältää alv:n. Stripen omat maksunvälitysmaksut maksat suoraan Stripelle, myös kokeilun aikana.':
+      'Taken automatically from every online order, VAT included. You pay Stripe\'s own processing fees directly to Stripe, during the trial too.',
+    'Kokeile ensin maksutta':
+      'Try it free first',
+    'Sen jälkeen 690 € + alv vuodessa ja 2,5 % tilauksista. Sopimus on 12 kuukautta kerrallaan.':
+      'After that 690 € + VAT a year and 2.5 % of the orders. The contract runs 12 months at a time.',
+    '+ alv vuodessa, ja 2,5 % tilauksista':
+      '+ VAT per year, and 2.5 % of the orders',
+    'Ravintolan verkkosivut ja verkkotilaukset yhdellä sopimuksella. Kokeilu on maksuton kuukauden ajan tai kunnes verkkotilauksia on kertynyt 1 000 eurolla. Sopimus on 12 kuukautta kerrallaan.':
+      'A restaurant website and online ordering in one contract. The trial is free for a month or until online orders reach 1,000 euros. The contract runs 12 months at a time.',
+    'Verkkosivut ja ylläpito sisältyvät':
+      'Website and upkeep included',
+    'Keittiön tilausnäkymä':
+      'Kitchen order screen',
+    'Ruokalistan ja hintojen muutokset':
+      'Menu and price changes',
+    'Rahat suoraan omalle Stripe-tilille':
+      'Money straight to your own Stripe account',
+    'Stripen maksunvälitysmaksut erikseen':
+      'Stripe\'s processing fees are separate',
     'Tilausjärjestelmä ravintoloille': 'Ordering system for restaurants',
     'Tilaukset omalta sivulta,': 'Orders from your own site,',
     'ilman välikäsiä.': 'with nobody in between.',
