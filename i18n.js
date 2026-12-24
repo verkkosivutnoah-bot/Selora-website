@@ -380,7 +380,7 @@
     'Pidätkö enemmän soittamisesta? ': 'Prefer to call? ',
     'Kiitos yhteydenotostasi. Palaamme sinulle 4 tunnin sisällä arkipäivisin ja sovimme maksuttoman kartoituspuhelun.':
       'Thanks for getting in touch. We\'ll be back to you within 4 working hours to set up your free discovery call.',
-    'Hyväksyn, että Selora Oy käsittelee henkilötietojani yhteydenottoa varten': 'I agree to Selora Oy processing my personal data for contact purposes, in accordance with our',
+    'Hyväksyn, että Selora käsittelee henkilötietojani yhteydenottoa varten': 'I agree to Selora processing my personal data for contact purposes, in accordance with our',
     'Olen lukenut ja hyväksyn': 'I have read and accept',
     'ja hyväksyn henkilötietojeni käsittelyn.': 'and consent to processing of my personal data.',
     'Ensimmäinen tapaaminen on maksuton ja sitoumukseton': 'The first meeting is free and non-committal',
@@ -533,12 +533,12 @@
     'Etusivulle': 'Back to home',
 
     // ---------- footer / company / legal ----------
-    'Selora Oy': 'Selora Oy',
+    'Selora (toiminimi)': 'Selora (sole trader)',
     'Autamme suomalaisia yrityksiä kasvamaan tekoälyn avulla. Nopea käyttöönotto ja selkeät tulokset.':
       'We help Finnish businesses grow with AI. Fast onboarding, clear results.',
     'Autamme suomalaisia yrityksiä kasvamaan tekoälyn avulla. Rakennamme, konfiguroimme ja toimitamme sinulle valmiina alle 48 tunnissa.':
       'We help Finnish businesses grow with AI. We build, configure and deliver — fully ready in under 48 hours.',
-    '© 2025 Selora Oy · Y-tunnus: 3535677-9 · Kaikki oikeudet pidätetään.': '© 2025 Selora Oy · Business ID: 3535677-9 · All rights reserved.',
+    '© 2025 Selora · Y-tunnus: 3535677-9 · Kaikki oikeudet pidätetään.': '© 2025 Selora · Business ID: 3535677-9 · All rights reserved.',
     '© 2025 Selora. Kaikki oikeudet pidätetään.': '© 2025 Selora. All rights reserved.',
     '© 2025 Selora. Kaikki oikeudet pidätetään.  ·  ': '© 2025 Selora. All rights reserved.  ·  ',
     'Tietosuojaseloste, Selora': 'Privacy Policy — Selora',
@@ -546,9 +546,9 @@
     'Tietosuojaselosteen päivittäminen': 'Updates to this policy',
     'Henkilötietojesi rekisterinpitäjä on:': 'The controller of your personal data is:',
     'Rekisterinpitäjän tiedot': 'Controller details',
-    'Selora Oy, tietosuoja-asiat': 'Selora Oy, privacy matters',
+    'Selora, tietosuoja-asiat': 'Selora, privacy matters',
     'Mitä henkilötietoja käsittelemme ja miksi': 'What personal data we process and why',
-    'Selora Oy käsittelee henkilötietoja seuraavissa yhteyksissä:': 'Selora Oy processes personal data in the following contexts:',
+    'Selora käsittelee henkilötietoja seuraavissa yhteyksissä:': 'Selora processes personal data in the following contexts:',
     'Tekoälyjärjestelmän henkilötietojen käsittely': 'Personal data processing in the AI system',
     'Seloran tekoälyvastaanottaja käyttää automaattista puheentunnistusta ja tekoälyä puheluiden käsittelyyn asiakkaidemme puolesta. Tämä tarkoittaa, että kun soitat Seloran palveluita käyttävän yrityksen numeroon, seuraavat asiat tapahtuvat:':
       'The Selora AI receptionist uses automatic speech recognition and AI to handle calls on our customers\' behalf. This means when you call a number that uses Selora, the following happens:',
@@ -1274,8 +1274,8 @@
     'Tekoäly vs ihmisvastaanottaja': 'AI vs human receptionist',
 
     // ---------- tietosuojaseloste.html ----------
-    'Selora Oy:n tietosuojaseloste. Tietoa henkilötietojen käsittelystä tekoälyvastaanottajapalvelussa ja yhteydenottolomakkeessa.':
-      'Selora Oy privacy policy. Information about how personal data is processed in our AI receptionist service and contact form.',
+    'Seloran tietosuojaseloste. Tietoa henkilötietojen käsittelystä tekoälyvastaanottajapalvelussa ja yhteydenottolomakkeessa.':
+      'Selora privacy policy. Information about how personal data is processed in our AI receptionist service and contact form.',
     'Oikeudelliset tiedot': 'Legal information',
     '01. Rekisterinpitäjä': '01. Controller',
     'Sähköposti:': 'Email:',
@@ -1654,7 +1654,7 @@
     'tietosuoja.fi': 'tietosuoja.fi',
     'Y-tunnus: 3535677-9': 'Business ID: 3535677-9',
     'Osoite: Helsinki, Suomi': 'Address: Helsinki, Finland',
-    '© 2025 Selora Oy ·': '© 2025 Selora Oy ·',
+    '© 2025 Selora ·': '© 2025 Selora ·',
     'Postiosoite: PL 800, 00531 Helsinki': 'Postal address: PL 800, 00531 Helsinki',
     'Puhelin: 029 566 6700': 'Phone: 029 566 6700',
     'Verkkosivusto:': 'Website:',
@@ -1663,7 +1663,7 @@
     'seloste': 'policy',
     'Tietoja': 'About',
     'Selora.fi · Älä enää missaa puhelua': 'Selora.fi · Never miss a call again',
-    '© 2025 Selora Oy · Y-tunnus 3535677-9': '© 2025 Selora Oy · Business ID 3535677-9',
+    '© 2025 Selora · Y-tunnus 3535677-9': '© 2025 Selora · Business ID 3535677-9',
 
     // -------- nav / common --------
     'Etusivu': 'Home',
@@ -2729,9 +2729,9 @@
       'The Selora AI receptionist rollout in four stages: within 48 hours calls handle themselves.',
 
     // hero description on index (comma variant of an entry that was em-dashed)
-    'Selora Oy on suomalainen tekoälyvastaanottaja kaiken kokoisille pk-yrityksille toimialasta riippumatta. Vastaa puheluihin 24/7, varaa ajat suoraan kalenteriisi ja lähettää vahvistusviestit. Suomeksi.':
+    'Selora on suomalainen tekoälyvastaanottaja kaiken kokoisille pk-yrityksille toimialasta riippumatta. Vastaa puheluihin 24/7, varaa ajat suoraan kalenteriisi ja lähettää vahvistusviestit. Suomeksi.':
       'Selora is a Finnish AI receptionist for small and mid-size businesses of every industry. Answers calls 24/7, books appointments straight to your calendar and sends confirmation messages. In Finnish.',
-    'Selora Oy on suomalainen tekoälyvastaanottaja-palvelu pk-yrityksille. Vastaa puheluihin 24/7, varaa ajat, tunnistaa potentiaaliset asiakkaat. Ilmainen demo, käyttöönotto 48 tunnissa, alkaen 212 €/kk.':
+    'Selora on suomalainen tekoälyvastaanottaja-palvelu pk-yrityksille. Vastaa puheluihin 24/7, varaa ajat, tunnistaa potentiaaliset asiakkaat. Ilmainen demo, käyttöönotto 48 tunnissa, alkaen 212 €/kk.':
       'Selora is a Finnish AI receptionist service for small and mid-size businesses. Answers calls 24/7, books appointments and qualifies prospects. Free demo, live in 48 hours, from €212/mo.',
     'Sinulle tehtäisiin sama, omalla nimellä, omilla palveluilla.':
       'Yours would be built the same way — with your own name and your own services.',
@@ -2885,8 +2885,8 @@
     'Varaa esittely →': 'Book a demo →',
 
     // page titles + meta descriptions (SEO relevant, EN mirrors help canonical alt-lang)
-    'Selora Oy, Tekoälyvastaanottaja suomalaisille pk-yrityksille': 'Selora, AI receptionist for Finnish SMBs',
-    'Selora Oy, Tekoälyvastaanottaja suomalaisille pk-yrityksille | selora.fi':
+    'Selora, Tekoälyvastaanottaja suomalaisille pk-yrityksille': 'Selora, AI receptionist for Finnish SMBs',
+    'Selora, Tekoälyvastaanottaja suomalaisille pk-yrityksille | selora.fi':
       'Selora, AI receptionist for Finnish SMBs | selora.fi',
     'Tekoälyvastaanottajat, Selora': 'AI receptionists, Selora',
     'Hinnoittelu, Selora': 'Pricing, Selora',
