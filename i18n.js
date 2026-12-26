@@ -4241,6 +4241,7 @@
     'sivusto': 'site',
     'sivustoa': 'sites',
     'etunimi@yritys.fi': 'firstname@company.com',
+    "Maksuton sivustoarvio, kolme korjausta 24 h:ssa.": "A free site review, three fixes within 24 h.",
   };
 
   // Reverse map for completeness when the page already happens to be in EN
