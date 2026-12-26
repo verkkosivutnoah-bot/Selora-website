@@ -2786,8 +2786,8 @@
       'Free trial',
     'kokeilun ajan':
       'during the trial',
-    'Kokeilu kestää kuukauden tai kunnes verkkotilauksia on kertynyt 1 000 eurolla, kumpi täyttyy ensin. Sen aikana voit lopettaa ilman kuluja.':
-      'The trial lasts a month or until online orders reach 1,000 euros, whichever comes first. You can stop during it at no cost.',
+    'Kokeilu kestää kuukauden tai kunnes verkkotilauksia on kertynyt 690 eurolla, kumpi täyttyy ensin. Sen aikana voit lopettaa ilman kuluja.':
+      'The trial lasts a month or until online orders reach 690 euros, whichever comes first. You can stop during it at no cost.',
     '+ alv vuodessa':
       '+ VAT per year',
     'Sivusto, tilausjärjestelmä, ylläpito ja ruokalistan muutokset. Laskutetaan vuodeksi etukäteen, kun kokeilu päättyy.':
@@ -2810,8 +2810,8 @@
       'A restaurant website, online ordering and a kitchen screen in one contract. Try it with your own customers first, and pay only once the trial ends.',
     'Kokeilun ajan':
       'During the trial',
-    'Kuukausi tai 1 000 € verkkotilauksia, kumpi täyttyy ensin. Voit lopettaa kokeilun aikana ilman kuluja.':
-      'A month or 1,000 € of online orders, whichever comes first. You can stop during the trial at no cost.',
+    'Kuukausi tai 690 € verkkotilauksia, kumpi täyttyy ensin. Voit lopettaa kokeilun aikana ilman kuluja.':
+      'A month or 690 € of online orders, whichever comes first. You can stop during the trial at no cost.',
     'Kokeilun jälkeen':
       'After the trial',
     'Vuosimaksu':
