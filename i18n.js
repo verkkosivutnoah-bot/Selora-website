@@ -4247,6 +4247,9 @@
     "1-4 sivua, mobiilioptimoitu": "1-4 pages, mobile optimised",
     "1-4 sivua riittää": "1-4 pages is enough",
     "1-4 sivua": "1-4 pages",
+    "1-9 henkilöä": "1-9 people",
+    "10-49 henkilöä": "10-49 people",
+    "50-199 henkilöä": "50-199 people",
   };
 
   // Reverse map for completeness when the page already happens to be in EN
