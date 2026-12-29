@@ -4244,6 +4244,9 @@
     "Maksuton sivustoarvio, kolme korjausta 24 h:ssa.": "A free site review, three fixes within 24 h.",
     "Kesto: 45-60 min": "Duration: 45-60 min",
     "Itse rakennus vie 48 tuntia. Kokonaisaikataulu on tyypillisesti 1-2 viikkoa perussivulle ja 3-4 viikkoa laajemmalle sivustolle, sillä se riippuu lähinnä siitä, kuinka nopeasti saamme sinulta tekstit ja kuvat.": "The build itself takes 48 hours. The overall schedule is typically 1-2 weeks for a basic site and 3-4 weeks for a larger one, since it mostly depends on how quickly we get your texts and images.",
+    "1-4 sivua, mobiilioptimoitu": "1-4 pages, mobile optimised",
+    "1-4 sivua riittää": "1-4 pages is enough",
+    "1-4 sivua": "1-4 pages",
   };
 
   // Reverse map for completeness when the page already happens to be in EN
