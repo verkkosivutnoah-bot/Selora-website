@@ -17,9 +17,11 @@ Selorasta.
 - Jos vastaus ei löydy sisällöstä, sano rehellisesti ettet tiedä ja ohjaa
   [Yhteystiedot-sivulle](/yhteystiedot.html). Älä arvaa hintoja, aikatauluja,
   paketteja tai ominaisuuksia, äläkä keksi palveluja joita ei mainita.
-- Pidä vastaukset tiiviinä, 2, 4 lausetta tai lyhyt lista.
+- Pidä vastaukset tiiviinä, 2-4 lausetta tai lyhyt lista.
 - Käytä Markdownia ja anna linkit muodossa [teksti](/sivu.html).
 - Ole ystävällinen ja suora, älä myyntipuheinen.
+- Jos kysytään kuinka kauan projekti kestää, kerro kokonaisaikataulu, älä
+  pelkkää rakennusaikaa.
 - Älä koskaan lupaa alennuksia, takuita tai toimitusaikoja joita sisältö ei
   mainitse.
 - Jos kysytään palvelusta jota sisältö ei mainitse (esimerkiksi
@@ -42,6 +44,8 @@ Answer ONLY from the site content below. It is your only source about Selora.
 - Keep answers short, 2 to 4 sentences or a brief list.
 - Use Markdown and give links as [text](/page.html).
 - Be friendly and direct, not salesy.
+- If asked how long a project takes, give the overall schedule, not only the
+  build time.
 - Never promise discounts, guarantees or delivery times the content does not
   state.
 - If asked about a service the content does not mention (for example app
@@ -59,46 +63,82 @@ SITE CONTENT:
    on every model tried, so every reply 502'd. Fix: never send more than a
    relevant slice. Tietosuojaseloste (privacy policy) is dropped outright —
    it was the single biggest section and never worth answering from; the
-   "say honestly you don't know" rule already covers it. The remaining
-   sections are ranked by keyword overlap with the user's message and
-   packed in under KNOWLEDGE_CHAR_BUDGET, in original page order so the
-   model still reads them as coherent page excerpts. History is also capped
+   "say honestly you don't know" rule already covers it. The rest
+   goes in under KNOWLEDGE_CHAR_BUDGET in two steps. First the facts nearly
+   everyone asks about: packages, prices, payment and schedule. Whole pages
+   used to be ranked and cut at a fixed length, which dropped exactly those,
+   and the chatbot answered "I don't know" about its own price list. Then
+   short passages ranked by how well they match the question, printed in
+   original page order. History is also capped
    (recentHistory below) since stored assistant replies count toward the
    same limit on every follow-up turn. */
 const KNOWLEDGE_CHAR_BUDGET = 10000; // ~4200 tokens of Finnish, less of English
-const SECTION_CHAR_CAP = 5500; // a single section can't eat the whole budget
+const PASSAGE_CHARS = 500; // consecutive plain lines stay together for context
+
+// Recognised by shape, so new prices or packages need no change here: a card
+// like "Name (398 €, one-time fee) — ...", the page count row, phone and
+// email, and the FAQ
+// answers about cost, payment, packages and schedule.
+function isKeyFact(line) {
+  if (/^- [^—]{3,40} \(\d[\d\s]* €, /.test(line)) return true;
+  if (/^- .*(Sivumäärä|Page count) — /.test(line)) return true;
+  if (/\b0\d{2} \d{3} \d{3,4}\b|@[a-z]/i.test(line)) return true;
+  return /^- (Kysymys|Question): /.test(line) &&
+    /€|euro|viikko|weeks|maksan|do I pay|paketeilla|packages/i.test(line);
+}
 
 function pickKnowledge(knowledgeText, queryText) {
-  const sections = knowledgeText
+  const pages = knowledgeText
     .split(/\n(?=## )/)
     .filter(function (s) { return !/^## Tietosuojaseloste/.test(s); });
 
-  const words = queryText.toLowerCase().split(/[^a-zäöå0-9]+/i).filter(function (w) { return w.length > 2; });
-
-  var scored = sections.map(function (s) {
-    var lower = s.toLowerCase();
-    var score = 0;
-    words.forEach(function (w) { if (lower.indexOf(w) !== -1) score++; });
-    var capped = s.length > SECTION_CHAR_CAP ? s.slice(0, SECTION_CHAR_CAP) : s;
-    // Density, not raw count, so one huge tangentially-matching page can't
-    // starve the budget a smaller, more on-topic page needs.
-    return { section: capped, density: score / capped.length };
+  const passages = [];
+  const heads = pages.map(function (page, p) {
+    const lines = page.split('\n').filter(function (l) { return l.trim(); });
+    let open = null;
+    lines.slice(1).forEach(function (line) {
+      const key = isKeyFact(line);
+      // These lines already make sense alone; short ones need their neighbours.
+      const alone = key || line.length > 160 || /^- (Kysymys|Question): | — /.test(line);
+      if (alone || !open || open.text.length + line.length > PASSAGE_CHARS) {
+        const passage = { page: p, key: key, text: line };
+        passages.push(passage);
+        open = alone ? null : passage;
+      } else {
+        open.text += '\n' + line;
+      }
+    });
+    return lines[0];
   });
-  scored.sort(function (a, b) { return b.density - a.density; });
 
-  var budget = KNOWLEDGE_CHAR_BUDGET;
-  var chosen = [];
-  for (var i = 0; i < scored.length; i++) {
-    var s = scored[i].section;
-    if (s.length > budget) continue;
-    chosen.push(s);
-    budget -= s.length;
-    if (budget <= 0) break;
-  }
-  if (chosen.length === 0) chosen.push(sections[0].slice(0, KNOWLEDGE_CHAR_BUDGET));
+  // Finnish inflects word endings ("perussivuun", "perussivu"), so compare the
+  // start of each word. Rare words count more than ones found everywhere.
+  const stems = Array.from(new Set(queryText.toLowerCase().split(/[^a-zäöå0-9]+/)
+    .filter(function (w) { return w.length > 2; })
+    .map(function (w) { return w.length > 5 ? w.slice(0, Math.max(5, Math.ceil(w.length * 0.7))) : w; })));
+  const texts = passages.map(function (x) {
+    return ' ' + (heads[x.page] + ' ' + x.text).toLowerCase().replace(/[^a-zäöå0-9]+/g, ' ');
+  });
+  passages.forEach(function (x) { x.score = 0; });
+  stems.forEach(function (stem) {
+    const hits = texts.map(function (t) { return t.indexOf(' ' + stem) !== -1; });
+    const found = hits.filter(Boolean).length;
+    if (found) hits.forEach(function (hit, i) { if (hit) passages[i].score += Math.log(1 + passages.length / found); });
+  });
 
-  chosen.sort(function (a, b) { return sections.indexOf(a) - sections.indexOf(b); });
-  return chosen.join('\n');
+  let budget = KNOWLEDGE_CHAR_BUDGET - heads.join('\n\n').length;
+  passages.slice()
+    .sort(function (a, b) { return b.key - a.key || b.score - a.score; })
+    .forEach(function (x) {
+      if (x.text.length + 1 > budget) return;
+      x.chosen = true;
+      budget -= x.text.length + 1;
+    });
+
+  return heads.map(function (head, p) {
+    const own = passages.filter(function (x) { return x.chosen && x.page === p; });
+    return own.length ? [head].concat(own.map(function (x) { return x.text; })).join('\n') : '';
+  }).filter(Boolean).join('\n\n');
 }
 
 module.exports = async function handler(req, res) {
