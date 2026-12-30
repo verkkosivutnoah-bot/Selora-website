@@ -4251,6 +4251,8 @@
     '10-49 henkilöä': '10-49 people',
     '50-199 henkilöä': '50-199 people',
     'Kakkaemoji pitelee asetta': 'Poop emoji holding a gun',
+    'Selkeä': 'Clear',
+    'kertamaksu.': 'one-time fee.',
   };
 
   // Reverse map for completeness when the page already happens to be in EN
