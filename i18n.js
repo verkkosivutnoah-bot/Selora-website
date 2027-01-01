@@ -4253,6 +4253,7 @@
     'Kakkaemoji pitelee asetta': 'Poop emoji holding a gun',
     'Selkeä': 'Clear',
     'kertamaksu.': 'one-time fee.',
+    'Web Design Services | Selora': 'Web Design Services | Selora',
   };
 
   // Reverse map for completeness when the page already happens to be in EN
