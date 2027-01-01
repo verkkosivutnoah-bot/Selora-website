@@ -398,6 +398,19 @@
    shared design system. Motion is transform/opacity only.
    ============================================================ */
 .contact-2026 { position: relative; }
+#site-header .contact-language, .mobile-menu-top .contact-language { display:inline-flex !important; visibility:visible !important; opacity:1 !important; align-items:center; justify-content:center; min-height:44px; min-width:44px; padding:0 .5rem; color:#fff; font-size:.875rem; font-weight:500; text-decoration:underline; text-underline-offset:4px; white-space:nowrap; }
+#site-header .contact-language:focus-visible, .mobile-menu-top .contact-language:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+#site-header .hamburger, #site-header .btn-nav-cta, .cta-btns .btn, #arviot .rv-btn { min-height:44px; }
+#site-header .hamburger { min-width:44px; }
+#ajanvaraus, #arviot { scroll-margin-top:5rem; }
+.contact-2026 .bd-right, .contact-2026 .form-group, .contact-2026 .form-row { min-width:0; }
+.contact-2026 .form-control { min-width:0; max-width:100%; font-size:1rem; }
+.contact-2026 .form-label, .contact-2026 .form-check label, .contact-2026 .bd-card-lead, .contact-2026 .success-sub { font-size:1rem; color:#334155; }
+.contact-2026 .form-control::placeholder { color:#64748b; }
+.contact-2026 .feedback-link { display:inline-flex; align-items:center; min-height:44px; color:var(--blue); text-underline-offset:3px; }
+.footer-nav { flex-wrap:wrap; }
+@media (max-width:900px) { #site-header .nav-right { gap:.4rem; } #site-header .nav-bar { padding-inline:1rem; } #site-header .desktop-nav a { padding-inline:.45rem; } }
+@media (max-width:768px) { #site-header .nav-right { display:flex !important; align-items:center; } .mobile-menu-top .contact-language { margin-left:auto; margin-right:.75rem; } }
 
 /* ---- band that carries the contact rail, just under the hero ---- */
 .c-band { position: relative; overflow: hidden; padding: 3.25rem 0 1.25rem; }
@@ -520,23 +533,24 @@
 </style>
 </head>
 <body>
-<a href="#main" class="selora-skip">Hyppää sisältöön</a>
+<a href="#main" class="selora-skip">Skip to content</a>
 
 <div class="page-hero">
   <canvas id="pageCanvas"></canvas>
   <header class="site-header" id="site-header">
     <div class="nav-bar">
       <a href="index.html" class="logo"><img src="/assets/img/logo-90.webp" width="30" height="30" alt="Selora" style="flex-shrink:0;border-radius:25%;display:block;" loading="eager" fetchpriority="high">SELORA</a>
-      <nav class="desktop-nav">
-        <a href="index.html">Etusivu</a>
-        <a href="services.html">Palvelut</a>
-        <a href="pricing.html">Hinnoittelu</a>
-        <a href="contact.html" class="active">Yhteystiedot</a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
       </nav>
       <div class="nav-right">
+        <a class="contact-language" href="yhteystiedot.html" hreflang="fi" lang="fi" aria-label="Suomeksi">Suomi</a>
         <!-- HIDDEN: client portal disabled, <a href="kirjaudu.html" class="btn btn-nav-cta" style="padding:0.45rem 1rem;font-size:0.75rem;color:rgba(255,255,255,0.75);text-decoration:none;font-weight:400;transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.75)'">Kirjaudu</a> -->
-        <a href="#ajanvaraus" class="btn btn-light btn-nav-cta" style="padding:0.45rem 1.2rem;font-size:0.75rem;">Varaa demo →</a>
-        <button class="hamburger" id="menuBtn" aria-label="Avaa valikko" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu()">
+        <a href="#ajanvaraus" class="btn btn-light btn-nav-cta" style="padding:0.45rem 1.2rem;font-size:0.75rem;">Book a free demo →</a>
+        <button class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu()">
           <svg class="menu-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
             <path class="menu-path-main" d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22"/>
             <path d="M7 16 27 16"/>
@@ -546,13 +560,12 @@
     </div>
   </header>
   <div class="page-title-block">
-    <p class="page-label" data-sl-reveal>Ota yhteyttä</p>
-    <h1 data-sl-split>Kerro meille,<br><span class="accent">mitä tarvitset.</span></h1>
-    <p class="page-hero-sub" data-sl-reveal style="--sl-delay:520ms">Vastaamme viestiisi 4 tunnin sisällä arkipäivisin. Ei myyntipuhetta, vain selkeä ehdotus siitä miten voimme auttaa.</p>
+    <p class="page-label" data-sl-reveal>Contact Selora</p>
+    <h1 data-sl-split>Tell us about<br><span class="accent">your website.</span></h1>
+    <p class="page-hero-sub" data-sl-reveal style="--sl-delay:520ms">Book a free 30-minute demo or send an enquiry. We reply within 4 hours on business days.</p>
     <div class="page-hero-chips" data-sl-reveal style="--sl-delay:760ms">
-      <span class="phc"><b>4 h</b> vasteaika</span>
-      <span class="phc"><b>30 min</b> maksuton kartoitus</span>
-      <span class="phc"><b>0 €</b> sitoumuksia</span>
+      <a class="btn btn-light" href="#ajanvaraus" style="min-height:44px">Book a free demo →</a>
+      <a class="btn btn-ghost" href="#arviot" style="min-height:44px">Existing customer feedback</a>
     </div>
   </div>
 </div>
@@ -565,30 +578,31 @@
     <div class="bd-grid">
 
       <div class="bd-left">
-        <p class="section-label" data-sl-reveal>Ota yhteyttä</p>
-        <h2 class="section-heading sl-swipe-host" data-sl-split>Puhutaan <span class="accent">30 minuuttia.</span></h2>
+        <p class="section-label" data-sl-reveal>New enquiries</p>
+        <h2 class="section-heading sl-swipe-host" data-sl-split>Book a demo or <span class="accent">send an enquiry.</span></h2>
+        <p class="section-sub">Choose a time for a free 30-minute call or use the enquiry form.</p>
 
         <ul class="bd-points">
           <li>
             <span class="bd-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
-            <p>Maksuton kartoituspuhelu, ei myyntipuhetta</p>
+            <p>The call is free with no obligation to buy.</p>
           </li>
           <li>
             <span class="bd-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span>
-            <p>Käymme läpi mitä sivustosi tarvitsee ja mitä ei</p>
+            <p>We’ll discuss what your website needs.</p>
           </li>
           <li>
             <span class="bd-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
-            <p>Saat kiinteän hinnan ja aikataulun kirjallisena</p>
+            <p>You’ll get a fixed price and timeline in writing.</p>
           </li>
         </ul>
 
                 <div class="bd-cta">
-          <p class="bd-cta-k">Etkö ole vielä valmis varaamaan?</p>
-          <p class="bd-cta-t">Katso mitä olemme rakentaneet ja mitä sivusto maksaa. Molemmat vievät minuutin.</p>
+          <p class="bd-cta-k">Before you book</p>
+          <p class="bd-cta-t">See examples of our work and check website prices.</p>
           <div class="bd-cta-row">
-            <a class="bd-cta-btn" href="verkkosivusuunnittelu.html#esimerkkitoita">Katso esimerkit →</a>
-            <a class="bd-cta-btn is-ghost" href="pricing.html">Hinnat alkaen 398 €</a>
+            <a class="bd-cta-btn" href="examples.html">View examples →</a>
+            <a class="bd-cta-btn is-ghost" href="pricing.html">Prices from €398</a>
           </div>
         </div>
       </div>
@@ -598,15 +612,15 @@
         <div class="bd-frame">
           <div class="bd-card">
 
-            <div class="bd-switch" role="tablist" aria-label="Valitse yhteydenottotapa">
-              <button class="bd-tab is-active" role="tab" id="tabbtn-booking" aria-selected="true" aria-controls="tab-booking" onclick="switchPanel('booking', this)">Varaa aika</button>
-              <button class="bd-tab" role="tab" id="tabbtn-contact" aria-selected="false" aria-controls="tab-contact" tabindex="-1" onclick="switchPanel('contact', this)">Lähetä viesti</button>
+            <div class="bd-switch" role="tablist" aria-label="Choose how to contact Selora">
+              <button class="bd-tab is-active" role="tab" id="tabbtn-booking" aria-selected="true" aria-controls="tab-booking" onclick="switchPanel('booking', this)">Book a free demo</button>
+              <button class="bd-tab" role="tab" id="tabbtn-contact" aria-selected="false" aria-controls="tab-contact" tabindex="-1" onclick="switchPanel('contact', this)">Send an enquiry</button>
             </div>
 
             <div class="bd-panel" id="tab-booking" role="tabpanel" aria-labelledby="tabbtn-booking">
               <div class="bd-panel-top">
                 <span class="book-dot" aria-hidden="true"></span>
-                <span>Vapaat ajat reaaliajassa</span>
+                <span>Choose an available time for your 30-minute demo.</span>
               </div>
               <div id="cal-inline" aria-label="Varaa esittelypuhelu"></div>
                           <script type="text/javascript">
@@ -637,7 +651,7 @@
             </div>
 
             <div class="bd-panel" id="tab-contact" role="tabpanel" aria-labelledby="tabbtn-contact" hidden>
-              <p class="bd-card-lead">Kerro lyhyesti mitä tarvitset. Vastaamme neljän tunnin sisällä arkipäivisin.</p>
+              <p class="bd-card-lead">Tell us what you need for your website. We reply within 4 hours on business days. You can skip the phone number, industry, employee count and message fields. For Finnish mobile numbers, use the international format +358 4X XXX XXXX.</p>
               <form class="contact-form" id="contactForm" novalidate>
                             <input type="hidden" name="_subject" value="Uusi yhteydenotto, Selora" />
                             <p class="form-summary" id="formSummary" role="alert" tabindex="-1"></p>
@@ -712,8 +726,8 @@
                             <div class="success-icon-wrap" aria-hidden="true">
                               <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
                             </div>
-                            <div class="success-title">Viesti lähetetty!</div>
-                            <div class="success-sub">Kiitos yhteydenotostasi. Palaamme sinulle 4 tunnin sisällä arkipäivisin ja sovimme maksuttoman kartoituspuhelun.</div>
+                            <div class="success-title">Your enquiry has been sent.</div>
+                            <div class="success-sub">Thank you for getting in touch. We’ll reply within 4 hours on business days to arrange your free call.</div>
                           </div>
             </div>
 
@@ -834,9 +848,10 @@
 <div class="section rv-section" id="arviot">
   <div class="container">
     <div class="rv-head">
-      <p class="section-label" data-sl-reveal>Palaute</p>
-      <h2 class="section-heading sl-swipe-host" data-sl-split>Miten meidän kanssa <span class="accent">meni?</span></h2>
-      <p class="section-sub" data-sl-reveal>Kerro kokemuksesi lyhyesti. Arvio tulee suoraan meille sähköpostilla, ja luemme jokaisen itse.</p>
+      <p class="section-label" data-sl-reveal>Existing customers</p>
+      <h2 class="section-heading sl-swipe-host" data-sl-split>Share your <span class="accent">feedback.</span></h2>
+      <p class="section-sub" data-sl-reveal>Tell us about your experience with Selora. Your feedback goes directly to us by email.</p>
+      <a class="feedback-link" href="#ajanvaraus">For a new project, book a demo or send an enquiry</a>
     </div>
 
     <div class="rv-card" data-selora-review data-sl-reveal
@@ -844,7 +859,7 @@
          data-rv-email="verkkosivut.noah@gmail.com"
          data-rv-from="Selora-sivusto">
       <fieldset class="rv-stars">
-        <legend>Arvosana 1 - 5 tähteä</legend>
+        <legend>Rate your experience from 1 to 5 stars</legend>
         <div class="rv-stars-row">
           <label class="rv-star"><input type="radio" name="rate" value="1" aria-label="1 tähti" /><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></label>
           <label class="rv-star"><input type="radio" name="rate" value="2" aria-label="2 tähteä" /><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></label>
@@ -853,12 +868,12 @@
           <label class="rv-star"><input type="radio" name="rate" value="5" aria-label="5 tähteä" /><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></label>
         </div>
         <p class="rv-word" aria-live="polite">
-          <span class="rv-w is-on" data-rv-w="0">Napauta tähtiä</span>
-          <span class="rv-w" data-rv-w="1">Huono</span>
-          <span class="rv-w" data-rv-w="2">Välttävä</span>
-          <span class="rv-w" data-rv-w="3">Ihan ok</span>
-          <span class="rv-w" data-rv-w="4">Hyvä!</span>
-          <span class="rv-w" data-rv-w="5">Erinomainen!</span>
+          <span class="rv-w is-on" data-rv-w="0">Choose a rating</span>
+          <span class="rv-w" data-rv-w="1">Poor</span>
+          <span class="rv-w" data-rv-w="2">Fair</span>
+          <span class="rv-w" data-rv-w="3">Average</span>
+          <span class="rv-w" data-rv-w="4">Good</span>
+          <span class="rv-w" data-rv-w="5">Excellent</span>
         </p>
       </fieldset>
 
@@ -910,11 +925,11 @@
 <div class="section">
   <div class="container">
     <div class="cta-block reveal">
-      <h2>Vielä <span class="accent">mietityttää?</span></h2>
-      <p>Ei ongelmaa. Lähetä meille lyhyt viesti tai soita suoraan, niin kerromme rehellisesti, kannattaako edetä.</p>
+      <h2>Discuss your <span class="accent">website.</span></h2>
+      <p>Call us or book a free 30-minute demo to discuss your project.</p>
       <div class="cta-btns">
-        <a href="tel:+358408151122" class="btn btn-ghost">Soita: 040 815 1122</a>
-        <a href="#ajanvaraus" class="btn btn-light">Varaa maksuton demo →</a>
+        <a href="tel:+358408151122" class="btn btn-ghost">Call +358 40 815 1122</a>
+        <a href="#ajanvaraus" class="btn btn-light">Book a free demo →</a>
       </div>
     </div>
   </div>
@@ -926,10 +941,10 @@
   <div class="footer-inner">
     <span class="footer-copy">© 2025 Selora · Y-tunnus: 3535677-9 · Kaikki oikeudet pidätetään.</span>
     <div class="footer-nav">
-      <a href="services.html">Palvelut</a>
-      <a href="pricing.html">Hinnoittelu</a>
-      <a href="contact.html">Yhteystiedot</a>
-      <a href="tietosuojaseloste.html">Tietosuojaseloste</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a href="tietosuojaseloste.html" hreflang="fi">Privacy policy (in Finnish)</a>
     </div>
   </div>
 </footer>
@@ -1080,26 +1095,27 @@ window.switchPanel = function (name, el) {
   <div class="mobile-menu" id="mobileMenu">
     <div class="mobile-menu-top">
       <a href="index.html" class="logo" style="display:flex;align-items:center;gap:0.55rem;color:#fff;text-decoration:none;font-size:0.95rem;font-weight:700;letter-spacing:0.18em;font-family:'Inter',sans-serif;"><img src="/assets/img/logo-90.webp" width="30" height="30" alt="Selora" style="flex-shrink:0;border-radius:25%;display:block;" loading="lazy">SELORA</a>
-      <button class="mobile-menu-close" onclick="toggleMobileMenu()" aria-label="Sulje valikko">
+      <a class="contact-language" href="yhteystiedot.html" hreflang="fi" lang="fi" aria-label="Suomeksi">Suomi</a>
+      <button class="mobile-menu-close" onclick="toggleMobileMenu()" aria-label="Close menu">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
       </button>
     </div>
-    <nav class="mobile-menu-nav">
-      <a href="index.html">Etusivu</a>
-      <a href="services.html">Palvelut</a>
-      <a href="pricing.html">Hinnoittelu</a>
-      <a href="contact.html" class="active">Yhteystiedot</a>
+    <nav class="mobile-menu-nav" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
     </nav>
     <div class="mobile-menu-foot">
       <div class="mobile-menu-cta">
-        <a href="#ajanvaraus">Varaa ilmainen demo →</a>
+        <a href="#ajanvaraus">Book a free demo →</a>
       </div>
       <div class="mobile-menu-contact">
-        <a href="tel:+358408151122">040 815 1122</a>
+        <a href="tel:+358408151122">+358 40 815 1122</a>
         <span class="mm-dot" aria-hidden="true">·</span>
         <a href="mailto:selora.tuki@gmail.com">selora.tuki@gmail.com</a>
       </div>
-      <p class="mobile-menu-note">Ensimmäinen kartoituspuhelu on maksuton.</p>
+      <p class="mobile-menu-note">Your first consultation is free.</p>
     </div>
   </div>
   <script>
