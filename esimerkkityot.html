@@ -394,6 +394,26 @@
 
   <style>
     .lib-section { padding-top: 4rem; }
+    #client-work, #design-concepts { scroll-margin-top: 5rem; }
+    .portfolio-language { display: inline-flex !important; align-items: center; justify-content: center; min-height: 44px; padding: 0 0.35rem; color: #fff; font-size: 0.85rem; font-weight: 500; text-decoration: underline; text-underline-offset: 0.22rem; white-space: nowrap; }
+    .portfolio-links .phc { min-height: 44px; align-items: center; color: #fff; background: rgba(5,12,26,0.65); text-decoration: underline; text-underline-offset: 0.2rem; }
+    .portfolio-links .phc:hover, .portfolio-language:hover { text-decoration-thickness: 2px; }
+    .portfolio-language:focus-visible, .portfolio-links a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+    .client-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.5rem; }
+    .client-card { min-width: 0; overflow: hidden; background: #fff; border: 1px solid rgba(15,23,42,0.09); border-radius: 1.25rem; box-shadow: 0 2px 12px rgba(15,23,42,0.06); }
+    .client-shot { aspect-ratio: 16 / 10; background: #eef2f7; }
+    .client-shot img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .client-card .lib-cta { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 0.2rem; }
+    .lib-section .section-sub, .lib-section .lib-meta, .electrician-feature p:not(.section-label) { font-size: 1rem; line-height: 1.65; color: #475569; }
+    .lib-section .lib-title { font-size: clamp(1.05rem,2vw,1.25rem); }
+    .electrician-feature { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; padding: clamp(1.25rem,3vw,2rem); margin-bottom: 2rem; background: #fff; border: 1px solid rgba(29,78,216,0.25); border-radius: 1.25rem; }
+    .electrician-feature .section-label { margin-bottom: 0.65rem; }
+    .electrician-feature h3 { font-size: clamp(1.3rem,3vw,1.75rem); font-weight: 500; margin-bottom: 0.5rem; }
+    .electrician-feature .btn { min-height: 44px; max-width: 100%; white-space: normal; }
+    .lib-section a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+    @media (max-width: 699px) { .client-grid { grid-template-columns: minmax(0,1fr); } }
+    @media (max-width: 480px) { .nav-bar { padding-inline: 1rem; } .nav-right { gap: 0.5rem; } .portfolio-language { font-size: 0.8rem; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     .lib-head { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-bottom: 2.5rem; }
     @media (min-width: 900px) { .lib-head { grid-template-columns: minmax(0,1fr) minmax(0,0.9fr); gap: 3rem; align-items: end; } }
     .lib-head .section-sub { margin: 0; }
@@ -471,6 +491,7 @@
           <a href="yhteystiedot.html">Yhteystiedot</a>
         </nav>
         <div class="nav-right">
+          <a class="portfolio-language" href="esimerkkityot.html" hreflang="fi" lang="fi" aria-label="Suomeksi">Suomeksi</a>
           <!-- HIDDEN: client portal disabled, <a href="kirjaudu.html" class="btn btn-nav-cta" style="padding:0.45rem 1rem;font-size:0.75rem;color:rgba(255,255,255,0.75);text-decoration:none;font-weight:400;transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.75)'">Kirjaudu</a> -->
         <a href="yhteystiedot.html" class="btn btn-light btn-nav-cta" style="padding:0.45rem 1.2rem;font-size:0.75rem;">Varaa demo →</a>
           <button class="hamburger" id="menuBtn" aria-label="Avaa valikko" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu()">
@@ -483,13 +504,13 @@
       </div>
     </header>
     <div class="page-title-block">
-      <p class="page-label" data-sl-reveal>Esimerkkityöt</p>
-      <h1 data-sl-split>Katso mitä olemme <span class="accent">rakentaneet.</span></h1>
-      <p class="page-hero-sub" data-sl-reveal style="--sl-delay:520ms">Yhdeksän esimerkkisivustoa, jotka voit avata ja kokeilla itse.</p>
-      <div class="page-hero-chips" data-sl-reveal style="--sl-delay:760ms">
-        <span class="phc"><b>0,6 s</b> latausaika</span>
-        <span class="phc"><b>100 %</b> mobiilioptimoitu</span>
-        <span class="phc"><b>398 €</b> alkaen, kertamaksu</span>
+      <p class="page-label" data-sl-reveal>Selora portfolio</p>
+      <h1 data-sl-split>Client websites and <span class="accent">design concepts</span></h1>
+      <p class="page-hero-sub" data-sl-reveal style="--sl-delay:520ms">See websites built for clients in Finland. Then explore nine demo websites for fictional businesses.</p>
+      <div class="page-hero-chips portfolio-links">
+        <a class="phc" href="#client-work">Client work</a>
+        <a class="phc" href="#design-concepts">Design concepts</a>
+        <a class="phc" href="portfolio/green-electrician.html">Canadian electrician demo</a>
       </div>
     </div>
   </div>
@@ -503,32 +524,70 @@
     </div>
   </div>
 
-  <section class="section lib-section">
+  <section class="section lib-section" id="client-work" aria-labelledby="client-work-heading">
     <div class="container">
       <div class="lib-head">
         <div>
-          <p class="section-label" data-sl-reveal>Esimerkkityöt</p>
-          <h2 class="section-heading sl-swipe-host" data-sl-split>Yhdeksän sivustoa, <span class="accent">yksi tapa tehdä.</span></h2>
+          <p class="section-label">Customer websites</p>
+          <h2 class="section-heading" id="client-work-heading">Client work</h2>
         </div>
-        <p class="section-sub" data-sl-words data-sl-reveal>Jokainen näistä on rakennettu alusta asti. Suodata toimialan mukaan ja avaa mikä tahansa, ne ovat oikeita sivustoja eivätkä kuvia.</p>
+        <p class="section-sub">See the online ordering pages for two pizzerias in Finland.</p>
       </div>
+      <div class="client-grid">
+        <article class="client-card">
+          <div class="client-shot"><img src="/assets/img/order-bambino.webp" alt="Bambino Pizzeria online ordering page" width="920" height="575" loading="eager" fetchpriority="high" decoding="async"></div>
+          <div class="lib-body">
+            <h3 class="lib-title">Bambino Pizzeria</h3>
+            <p class="lib-meta">Customers can order pizza through the restaurant’s website.</p>
+            <a class="lib-cta" href="/assets/img/order-bambino.webp">View the Bambino Pizzeria screenshot →</a>
+          </div>
+        </article>
+        <article class="client-card">
+          <div class="client-shot"><img src="/assets/img/order-hampin.webp" alt="Hämpin Pizzeria online ordering page" width="920" height="575" loading="lazy" decoding="async"></div>
+          <div class="lib-body">
+            <h3 class="lib-title">Hämpin Pizzeria</h3>
+            <p class="lib-meta">The restaurant’s website lets customers place orders online.</p>
+            <a class="lib-cta" href="/assets/img/order-hampin.webp">View the Hämpin Pizzeria screenshot →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt lib-section" id="design-concepts" aria-labelledby="concepts-heading">
+    <div class="container">
+      <div class="lib-head">
+        <div>
+          <p class="section-label">Fictional businesses</p>
+          <h2 class="section-heading" id="concepts-heading">Design concepts</h2>
+        </div>
+        <p class="section-sub">These nine websites are demonstrations for fictional businesses. Filter by industry to explore each design.</p>
+      </div>
+      <aside class="electrician-feature" aria-labelledby="electrician-heading">
+        <div>
+          <p class="section-label">Featured demo · Canada</p>
+          <h3 id="electrician-heading">The Green Electrician</h3>
+          <p>A website concept for a fictional electrical contractor in Toronto, Canada.</p>
+        </div>
+        <a class="btn btn-blue" href="portfolio/green-electrician.html">View the electrician demo →</a>
+      </aside>
 
       <div class="lib-controls">
-        <div class="lib-chips" role="tablist" aria-label="Suodata toimialan mukaan">
-          <button class="lib-chip is-on" type="button" role="tab" aria-selected="true" data-filter="kaikki">Kaikki</button>
-          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="kiinteisto">Kiinteistö</button>
-          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="kauppa">Verkkokauppa</button>
-          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="palvelut">Palveluala</button>
-          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="terveys">Terveys</button>
-          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="hyvinvointi">Hyvinvointi</button>
-          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="rahoitus">Rahoitus</button>
-          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="brandi">Brändi</button>
+        <div class="lib-chips" role="tablist" aria-label="Filter design concepts by industry">
+          <button class="lib-chip is-on" type="button" role="tab" aria-selected="true" data-filter="kaikki">All demos</button>
+          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="kiinteisto">Real estate</button>
+          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="kauppa">Online stores</button>
+          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="palvelut">Electrical services</button>
+          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="terveys">Healthcare</button>
+          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="hyvinvointi">Wellness</button>
+          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="rahoitus">Finance</button>
+          <button class="lib-chip" type="button" role="tab" aria-selected="false" data-filter="brandi">Branding</button>
         </div>
         <div class="lib-sort">
-          <label for="libSort">Järjestys</label>
+          <label for="libSort">Sort by</label>
           <select id="libSort">
-            <option value="newest">Uusimmat ensin</option>
-            <option value="name">Nimi A, Ö</option>
+            <option value="newest">Newest first</option>
+            <option value="name">Name A to Z</option>
           </select>
         </div>
       </div>
@@ -539,78 +598,78 @@
         <a class="lib-card" data-sl-pop data-cat="terveys" data-name="fernwood animal clinic" data-order="0" href="portfolio/fernwood/index.html" target="_blank" rel="noopener">
           <div class="lib-shot" data-src="portfolio/fernwood/index.html"><img src="/assets/img/story-fernwood.webp" alt="" width="920" height="575" loading="lazy" decoding="async"></div>
           <div class="lib-body">
-            <h2 class="lib-title">Fernwood Animal Clinic</h2>
-            <p class="lib-meta">Eläinklinikka · Ajanvaraus</p>
-            <span class="lib-cta">Katso sivusto →</span>
+            <h3 class="lib-title">Fernwood Animal Clinic</h3>
+            <p class="lib-meta">A veterinary clinic demo with appointment booking.</p>
+            <span class="lib-cta">View clinic demo →</span>
           </div>
         </a>
         <a class="lib-card" data-sl-pop data-cat="kiinteisto" data-name="ardenwood" data-order="1" href="portfolio/ardenwood/index.html" target="_blank" rel="noopener">
           <div class="lib-shot" data-src="portfolio/ardenwood/index.html"><img src="/assets/img/story-ardenwood.webp" alt="" width="920" height="575" loading="lazy" decoding="async"></div>
           <div class="lib-body">
-            <h2 class="lib-title">Ardenwood</h2>
-            <p class="lib-meta">Kiinteistönvälitys · Luksusasunnot</p>
-            <span class="lib-cta">Katso sivusto →</span>
+            <h3 class="lib-title">Ardenwood</h3>
+            <p class="lib-meta">A real estate demo featuring luxury homes.</p>
+            <span class="lib-cta">View Ardenwood demo →</span>
           </div>
         </a>
         <a class="lib-card" data-sl-pop data-cat="hyvinvointi" data-name="stillpoint" data-order="2" href="portfolio/stillpoint/index.html" target="_blank" rel="noopener">
           <div class="lib-shot" data-src="portfolio/stillpoint/index.html"><img src="/assets/img/story-stillpoint.webp" alt="" width="920" height="575" loading="lazy" decoding="async"></div>
           <div class="lib-body">
-            <h2 class="lib-title">Stillpoint</h2>
-            <p class="lib-meta">Terapiapalvelut · Liquid glass</p>
-            <span class="lib-cta">Katso sivusto →</span>
+            <h3 class="lib-title">Stillpoint</h3>
+            <p class="lib-meta">A therapy website demo with a glass effect.</p>
+            <span class="lib-cta">View therapy demo →</span>
           </div>
         </a>
         <a class="lib-card" data-sl-pop data-cat="rahoitus" data-name="aurelian" data-order="3" href="portfolio/aurelian/index.html" target="_blank" rel="noopener">
           <div class="lib-shot" data-src="portfolio/aurelian/index.html"><img src="/assets/img/story-aurelian.webp" alt="" width="920" height="575" loading="lazy" decoding="async"></div>
           <div class="lib-body">
-            <h2 class="lib-title">Aurelian</h2>
-            <p class="lib-meta">Yksityispankki · Three.js</p>
-            <span class="lib-cta">Katso sivusto →</span>
+            <h3 class="lib-title">Aurelian</h3>
+            <p class="lib-meta">A private banking website demo built with Three.js.</p>
+            <span class="lib-cta">View banking demo →</span>
           </div>
         </a>
         <a class="lib-card" data-sl-pop data-cat="kiinteisto" data-name="harbourline" data-order="4" href="portfolio/harbourline.html" target="_blank" rel="noopener">
           <div class="lib-shot" data-src="portfolio/harbourline.html"><img src="/assets/img/story-harbourline.webp" alt="" width="920" height="575" loading="lazy" decoding="async"></div>
           <div class="lib-body">
-            <h2 class="lib-title">Harbourline</h2>
-            <p class="lib-meta">Kiinteistönvälitys · Parallax</p>
-            <span class="lib-cta">Katso sivusto →</span>
+            <h3 class="lib-title">Harbourline</h3>
+            <p class="lib-meta">A real estate website demo with parallax scrolling.</p>
+            <span class="lib-cta">View Harbourline demo →</span>
           </div>
         </a>
         <a class="lib-card" data-sl-pop data-cat="palvelut" data-name="the green electrician" data-order="5" href="portfolio/green-electrician.html" target="_blank" rel="noopener">
           <div class="lib-shot" data-src="portfolio/green-electrician.html"><img src="/assets/img/story-green-electrician.webp" alt="" width="920" height="575" loading="lazy" decoding="async"></div>
           <div class="lib-body">
-            <h2 class="lib-title">The Green Electrician</h2>
-            <p class="lib-meta">Sähköurakointi · Toronto</p>
-            <span class="lib-cta">Katso sivusto →</span>
+            <h3 class="lib-title">The Green Electrician</h3>
+            <p class="lib-meta">A demo for a fictional electrician in Toronto, Canada.</p>
+            <span class="lib-cta">View the electrician demo →</span>
           </div>
         </a>
         <a class="lib-card" data-sl-pop data-cat="kauppa" data-name="nocturne" data-order="6" href="portfolio/nocturne.html" target="_blank" rel="noopener">
           <div class="lib-shot" data-src="portfolio/nocturne.html"><img src="/assets/img/story-nocturne.webp" alt="" width="920" height="575" loading="lazy" decoding="async"></div>
           <div class="lib-body">
-            <h2 class="lib-title">Nocturne</h2>
-            <p class="lib-meta">Muotibrändi · Verkkokauppa</p>
-            <span class="lib-cta">Katso sivusto →</span>
+            <h3 class="lib-title">Nocturne</h3>
+            <p class="lib-meta">An online store demo for a fashion brand.</p>
+            <span class="lib-cta">View fashion store demo →</span>
           </div>
         </a>
         <a class="lib-card" data-sl-pop data-cat="brandi" data-name="plume" data-order="7" href="portfolio/plume.html" target="_blank" rel="noopener">
           <div class="lib-shot" data-src="portfolio/plume.html"><img src="/assets/img/story-plume.webp" alt="" width="920" height="575" loading="lazy" decoding="async"></div>
           <div class="lib-body">
-            <h2 class="lib-title">Plume</h2>
-            <p class="lib-meta">Markkinointitoimisto · Brändi</p>
-            <span class="lib-cta">Katso sivusto →</span>
+            <h3 class="lib-title">Plume</h3>
+            <p class="lib-meta">A branding demo for a marketing agency.</p>
+            <span class="lib-cta">View agency demo →</span>
           </div>
         </a>
         <a class="lib-card" data-sl-pop data-cat="brandi" data-name="vantage" data-order="8" href="portfolio/vantage-site.html" target="_blank" rel="noopener">
           <div class="lib-shot" data-src="portfolio/vantage-site.html"><img src="/assets/img/story-vantage-site.webp" alt="" width="920" height="575" loading="lazy" decoding="async"></div>
           <div class="lib-body">
-            <h2 class="lib-title">Vantage</h2>
-            <p class="lib-meta">Interaktiivinen konsepti · Scroll</p>
-            <span class="lib-cta">Katso sivusto →</span>
+            <h3 class="lib-title">Vantage</h3>
+            <p class="lib-meta">An interactive demo that responds as you scroll.</p>
+            <span class="lib-cta">View interactive demo →</span>
           </div>
         </a>
       </div>
 
-      <p class="lib-empty" id="libEmpty" hidden>Ei osumia tällä suodattimella.</p>
+      <p class="lib-empty" id="libEmpty" hidden>No demos match this filter.</p>
 
       <div class="lib-foot">
         <p>Haluatko oman sivuston tälle listalle?</p>
