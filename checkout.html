@@ -556,7 +556,7 @@ async function startCheckout(plan) {
   }
   const priceId = PRICES[plan][billing];
   if (!priceId || priceId.length < 30) {
-    alert('Hinnat ei ole vielä konfiguoitu. Ota yhteyttä: noah@selora.fi');
+    alert('Hinnat ei ole vielä konfiguoitu. Ota yhteyttä: info@selora.fi');
     return;
   }
   document.getElementById('checkout-loading').classList.add('show');

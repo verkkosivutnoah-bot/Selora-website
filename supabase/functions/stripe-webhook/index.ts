@@ -194,7 +194,7 @@ async function sendConfirmationEmail(opts: {
               <hr style="border:none;border-top:1px solid #e2e8f0;margin:0 0 24px;">
 
               <p style="margin:0;font-size:13px;color:#94a3b8;text-align:center;">
-                Tarvitsetko apua? Ota yhteyttä: <a href="mailto:noah@selora.fi" style="color:#1D4ED8;text-decoration:none;">noah@selora.fi</a><br>
+                Tarvitsetko apua? Ota yhteyttä: <a href="mailto:info@selora.fi" style="color:#1D4ED8;text-decoration:none;">info@selora.fi</a><br>
                 Selora · Tekoälyvastaanottopalvelu suomalaisille yrityksille
               </p>
             </td>

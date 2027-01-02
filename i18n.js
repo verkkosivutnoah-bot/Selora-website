@@ -1560,8 +1560,8 @@
     'Takaisin dashboardiin': 'Back to dashboard',
     'Valitse paketti. Saat': 'Choose a plan. You get',
     'Miten puhelinnumero toimii?': 'How does the phone number work?',
-    'Hinnat ei ole vielä konfiguoitu. Ota yhteyttä: noah@selora.fi':
-      'Pricing not yet configured. Please contact: noah@selora.fi',
+    'Hinnat ei ole vielä konfiguoitu. Ota yhteyttä: info@selora.fi':
+      'Pricing not yet configured. Please contact: info@selora.fi',
     'Siirrytään maksusivulle...': 'Redirecting to checkout…',
     '© 2025 Selora. Kaikki oikeudet pidätetään.  · ': '© 2025 Selora. All rights reserved.  · ',
 
@@ -1649,7 +1649,7 @@
     'Selora.fi': 'Selora.fi',
     'selora.fi': 'selora.fi',
     'selora.fi/kirjaudu.html': 'selora.fi/login',
-    'selora.tuki@gmail.com': 'selora.tuki@gmail.com',
+    'info@selora.fi': 'info@selora.fi',
     'tietosuoja@om.fi': 'tietosuoja@om.fi',
     'tietosuoja.fi': 'tietosuoja.fi',
     'Y-tunnus: 3535677-9': 'Business ID: 3535677-9',

@@ -330,7 +330,7 @@ async function sendWelcomeEmail(opts: {
 
     <tr>
       <td style="padding:16px 36px;border-top:1px solid #e2e8f0;text-align:center;">
-        <p style="margin:0;font-size:12px;color:#94a3b8;">Kysyttävää? <a href="mailto:selora.tuki@gmail.com" style="color:#1D4ED8;text-decoration:none;">selora.tuki@gmail.com</a> · Selora</p>
+        <p style="margin:0;font-size:12px;color:#94a3b8;">Kysyttävää? <a href="mailto:info@selora.fi" style="color:#1D4ED8;text-decoration:none;">info@selora.fi</a> · Selora</p>
       </td>
     </tr>
 
